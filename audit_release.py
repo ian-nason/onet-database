@@ -3,7 +3,7 @@ import datetime,hashlib,importlib.metadata,inspect,json,pathlib,platform,re,subp
 import datapond_build
 import datapond_build.metadata as helper
 import onet
-DB=onet.HERE/'releases/31.0-release-final/onet.duckdb'
+DB=onet.HERE/'releases/31.1-release-final/onet.duckdb'
 def require(condition,label):
  if not condition:raise ValueError(label)
 def aggregate_checks(con):

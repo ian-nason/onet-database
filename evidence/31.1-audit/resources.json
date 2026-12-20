@@ -1,0 +1,17 @@
+{
+  "command": [
+    "python",
+    "audit_release.py",
+    "releases/31.1-release-final/onet.duckdb"
+  ],
+  "guard_sha256": "f27a2795c873ab19f6154656f29c049a9c733b323cbf1ce7cd74167149148493",
+  "exit_code": 0,
+  "stop_reason": null,
+  "elapsed_seconds": 0.2599130459998378,
+  "peak_process_group_rss_bytes_sampled": 5734400,
+  "peak_workspace_file_bytes_sampled": 211251148,
+  "workspace_file_scope": "All files under this isolated repository, including retained attempts and .git",
+  "minimum_available_memory_bytes": 9276731392,
+  "sample_interval_seconds": 0.25,
+  "completed_utc": "2026-12-20T17:43:28.636384+00:00"
+}

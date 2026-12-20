@@ -1,13 +1,13 @@
-# O*NET 31.0 subset data dictionary
+# O*NET 31.1 subset data dictionary
 
-Source: [O*NET 31.0 Database](https://www.onetcenter.org/database.html), USDOL/ETA, CC BY 4.0.
+Source: [O*NET 31.1 Database](https://www.onetcenter.org/database.html), USDOL/ETA, CC BY 4.0.
 See README for attribution, modifications, grain, interpretation and limitations. Original MM/YYYY update dates remain strings.
 
 ## occupation_data
 
 O*NET-SOC 2019 occupation codes, titles and descriptions; one row per occupation.
 
-Source file: `db_31_0_csv/occupation_data.csv`
+Source file: `db_31_1_csv/occupation_data.csv`
 Rows: 1,016
 
 | Column | Type | Nulls | Example | Join |
@@ -20,8 +20,8 @@ Rows: 1,016
 
 Alternate job titles and original source codes; many titles per occupation.
 
-Source file: `db_31_0_csv/job_titles.csv`
-Rows: 54,269
+Source file: `db_31_1_csv/job_titles.csv`
+Rows: 54,295
 
 | Column | Type | Nulls | Example | Join |
 |--------|------|-------|---------|------|
@@ -35,7 +35,7 @@ Rows: 54,269
 
 Sample job titles reported by workers, with My Next Move display flag.
 
-Source file: `db_31_0_csv/sample_of_reported_titles.csv`
+Source file: `db_31_1_csv/sample_of_reported_titles.csv`
 Rows: 8,189
 
 | Column | Type | Nulls | Example | Join |
@@ -49,7 +49,7 @@ Rows: 8,189
 
 Essential-skill importance and level ratings with uncertainty, flags and update month.
 
-Source file: `db_31_0_csv/essential_skills.csv`
+Source file: `db_31_1_csv/essential_skills.csv`
 Rows: 18,200
 
 | Column | Type | Nulls | Example | Join |
@@ -74,7 +74,7 @@ Rows: 18,200
 
 Transferable-skill importance and level ratings with uncertainty, flags and update month.
 
-Source file: `db_31_0_csv/transferable_skills.csv`
+Source file: `db_31_1_csv/transferable_skills.csv`
 Rows: 45,500
 
 | Column | Type | Nulls | Example | Join |
@@ -99,7 +99,7 @@ Rows: 45,500
 
 Work-context scale means and separate response-category percentages; never pool scales/categories.
 
-Source file: `db_31_0_csv/work_context.csv`
+Source file: `db_31_1_csv/work_context.csv`
 Rows: 305,389
 
 | Column | Type | Nulls | Example | Join |
@@ -125,7 +125,7 @@ Rows: 305,389
 
 Definitions of content-model elements, including hierarchy nodes beyond this subset.
 
-Source file: `db_31_0_csv/content_model_reference.csv`
+Source file: `db_31_1_csv/content_model_reference.csv`
 Rows: 3,006
 
 | Column | Type | Nulls | Example | Join |
@@ -138,7 +138,7 @@ Rows: 3,006
 
 Scale labels and native minimum/maximum values; no cross-scale normalization.
 
-Source file: `db_31_0_csv/scales_reference.csv`
+Source file: `db_31_1_csv/scales_reference.csv`
 Rows: 33
 
 | Column | Type | Nulls | Example | Join |
@@ -152,7 +152,7 @@ Rows: 33
 
 Illustrative descriptions for points on level scales; includes other O*NET domains.
 
-Source file: `db_31_0_csv/level_scale_anchors.csv`
+Source file: `db_31_1_csv/level_scale_anchors.csv`
 Rows: 483
 
 | Column | Type | Nulls | Example | Join |
@@ -168,7 +168,7 @@ Rows: 483
 
 Labels keyed by element, scale and category for work-context response distributions.
 
-Source file: `db_31_0_csv/work_context_categories.csv`
+Source file: `db_31_1_csv/work_context_categories.csv`
 Rows: 281
 
 | Column | Type | Nulls | Example | Join |
@@ -184,7 +184,7 @@ Rows: 281
 
 Collection modes, response rates and demographics; not population microdata.
 
-Source file: `db_31_0_csv/occupation_level_metadata.csv`
+Source file: `db_31_1_csv/occupation_level_metadata.csv`
 Rows: 32,280
 
 | Column | Type | Nulls | Example | Join |
@@ -201,7 +201,7 @@ Rows: 32,280
 
 Survey question identifiers keyed by element and scale; includes other domains.
 
-Source file: `db_31_0_csv/survey_booklet_locations.csv`
+Source file: `db_31_1_csv/survey_booklet_locations.csv`
 Rows: 211
 
 | Column | Type | Nulls | Example | Join |
@@ -216,7 +216,7 @@ Rows: 211
 
 ### occupation_data
 
-[Official dictionary](https://www.onetcenter.org/dictionary/31.0/csv/occupation_data.html)
+[Official dictionary](https://www.onetcenter.org/dictionary/31.1/csv/occupation_data.html)
 
 | Column | Original header | Definition |
 |---|---|---|
@@ -226,7 +226,7 @@ Rows: 211
 
 ### job_titles
 
-[Official dictionary](https://www.onetcenter.org/dictionary/31.0/csv/job_titles.html)
+[Official dictionary](https://www.onetcenter.org/dictionary/31.1/csv/job_titles.html)
 
 | Column | Original header | Definition |
 |---|---|---|
@@ -238,7 +238,7 @@ Rows: 211
 
 ### sample_of_reported_titles
 
-[Official dictionary](https://www.onetcenter.org/dictionary/31.0/csv/sample_of_reported_titles.html)
+[Official dictionary](https://www.onetcenter.org/dictionary/31.1/csv/sample_of_reported_titles.html)
 
 | Column | Original header | Definition |
 |---|---|---|
@@ -249,7 +249,7 @@ Rows: 211
 
 ### essential_skills
 
-[Official dictionary](https://www.onetcenter.org/dictionary/31.0/csv/essential_skills.html)
+[Official dictionary](https://www.onetcenter.org/dictionary/31.1/csv/essential_skills.html)
 
 | Column | Original header | Definition |
 |---|---|---|
@@ -271,7 +271,7 @@ Rows: 211
 
 ### transferable_skills
 
-[Official dictionary](https://www.onetcenter.org/dictionary/31.0/csv/transferable_skills.html)
+[Official dictionary](https://www.onetcenter.org/dictionary/31.1/csv/transferable_skills.html)
 
 | Column | Original header | Definition |
 |---|---|---|
@@ -293,7 +293,7 @@ Rows: 211
 
 ### work_context
 
-[Official dictionary](https://www.onetcenter.org/dictionary/31.0/csv/work_context.html)
+[Official dictionary](https://www.onetcenter.org/dictionary/31.1/csv/work_context.html)
 
 | Column | Original header | Definition |
 |---|---|---|
@@ -316,7 +316,7 @@ Rows: 211
 
 ### content_model_reference
 
-[Official dictionary](https://www.onetcenter.org/dictionary/31.0/csv/content_model_reference.html)
+[Official dictionary](https://www.onetcenter.org/dictionary/31.1/csv/content_model_reference.html)
 
 | Column | Original header | Definition |
 |---|---|---|
@@ -326,7 +326,7 @@ Rows: 211
 
 ### scales_reference
 
-[Official dictionary](https://www.onetcenter.org/dictionary/31.0/csv/scales_reference.html)
+[Official dictionary](https://www.onetcenter.org/dictionary/31.1/csv/scales_reference.html)
 
 | Column | Original header | Definition |
 |---|---|---|
@@ -337,7 +337,7 @@ Rows: 211
 
 ### level_scale_anchors
 
-[Official dictionary](https://www.onetcenter.org/dictionary/31.0/csv/level_scale_anchors.html)
+[Official dictionary](https://www.onetcenter.org/dictionary/31.1/csv/level_scale_anchors.html)
 
 | Column | Original header | Definition |
 |---|---|---|
@@ -350,7 +350,7 @@ Rows: 211
 
 ### work_context_categories
 
-[Official dictionary](https://www.onetcenter.org/dictionary/31.0/csv/work_context_categories.html)
+[Official dictionary](https://www.onetcenter.org/dictionary/31.1/csv/work_context_categories.html)
 
 | Column | Original header | Definition |
 |---|---|---|
@@ -363,7 +363,7 @@ Rows: 211
 
 ### occupation_level_metadata
 
-[Official dictionary](https://www.onetcenter.org/dictionary/31.0/csv/occupation_level_metadata.html)
+[Official dictionary](https://www.onetcenter.org/dictionary/31.1/csv/occupation_level_metadata.html)
 
 | Column | Original header | Definition |
 |---|---|---|
@@ -377,7 +377,7 @@ Rows: 211
 
 ### survey_booklet_locations
 
-[Official dictionary](https://www.onetcenter.org/dictionary/31.0/csv/survey_booklet_locations.html)
+[Official dictionary](https://www.onetcenter.org/dictionary/31.1/csv/survey_booklet_locations.html)
 
 | Column | Original header | Definition |
 |---|---|---|

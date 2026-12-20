@@ -1,6 +1,6 @@
 {
   "status": "passed",
-  "artifact_sha256": "b7908bb82e50d4aa0310a6400e2193e2b11946a9d663ff2c8f1171037585c11b",
+  "artifact_sha256": "cf7e234ffef4b188fac5669fb7cc236983370f532edb7f43a274638b8fc9cb14",
   "aggregate_violations": {
     "complete category groups": 0,
     "category percentage rounding": 0,

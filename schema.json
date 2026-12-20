@@ -27,10 +27,10 @@
       }
     ],
     "rows": 1016,
-    "member": "db_31_0_csv/occupation_data.csv",
+    "member": "db_31_1_csv/occupation_data.csv",
     "source_bytes": 268030,
     "source_sha256": "a09eae1d6609686e44e05b7290993a1c8b523d8ca224bc0eedc194c855c3ee02",
-    "dictionary_url": "https://www.onetcenter.org/dictionary/31.0/csv/occupation_data.html",
+    "dictionary_url": "https://www.onetcenter.org/dictionary/31.1/csv/occupation_data.html",
     "dictionary_sha256": "2518960b1794edd542f3d5f0468530e6d95599be7575c3e3967c1fe8d7ea4362"
   },
   "job_titles": {
@@ -76,11 +76,11 @@
         "optional": false
       }
     ],
-    "rows": 54269,
-    "member": "db_31_0_csv/job_titles.csv",
-    "source_bytes": 4504432,
-    "source_sha256": "75a3b46d6edc5996117c10c9ed488c9a06f7495d02969e9d12873ab14a21540c",
-    "dictionary_url": "https://www.onetcenter.org/dictionary/31.0/csv/job_titles.html",
+    "rows": 54295,
+    "member": "db_31_1_csv/job_titles.csv",
+    "source_bytes": 4506556,
+    "source_sha256": "32b194d7e85f89ae65000462099d5b8c7c0627795fa932b8d0cb56ad81f0003b",
+    "dictionary_url": "https://www.onetcenter.org/dictionary/31.1/csv/job_titles.html",
     "dictionary_sha256": "f507873d02469cf9549c77697bd2abc4fd68bf62d7f86145054e8749c45f450f"
   },
   "sample_of_reported_titles": {
@@ -119,10 +119,10 @@
       }
     ],
     "rows": 8189,
-    "member": "db_31_0_csv/sample_of_reported_titles.csv",
+    "member": "db_31_1_csv/sample_of_reported_titles.csv",
     "source_bytes": 601127,
     "source_sha256": "5d76040b7b0602ea217660648f8363e7980edd1870f96574a2eeaa6a822d2666",
-    "dictionary_url": "https://www.onetcenter.org/dictionary/31.0/csv/sample_of_reported_titles.html",
+    "dictionary_url": "https://www.onetcenter.org/dictionary/31.1/csv/sample_of_reported_titles.html",
     "dictionary_sha256": "946f04cc9ca1ac44e04a077536268341511ec960c10b55bd119ac85e850b2a2b"
   },
   "essential_skills": {
@@ -249,10 +249,10 @@
       }
     ],
     "rows": 18200,
-    "member": "db_31_0_csv/essential_skills.csv",
+    "member": "db_31_1_csv/essential_skills.csv",
     "source_bytes": 2328135,
     "source_sha256": "68c4d31d8c55077238395dca40cc4e6d32e6a608b5474bb8264b1f98ae415bd7",
-    "dictionary_url": "https://www.onetcenter.org/dictionary/31.0/csv/essential_skills.html",
+    "dictionary_url": "https://www.onetcenter.org/dictionary/31.1/csv/essential_skills.html",
     "dictionary_sha256": "fcabdeac51461bebbf3f750d8b46937ce2dfe46df14e5b1ec8d4429c5f0e6c3e"
   },
   "transferable_skills": {
@@ -379,10 +379,10 @@
       }
     ],
     "rows": 45500,
-    "member": "db_31_0_csv/transferable_skills.csv",
+    "member": "db_31_1_csv/transferable_skills.csv",
     "source_bytes": 6081245,
     "source_sha256": "f17d0419e818a3bf2f55076510c76c4aef01cc8f5aee2670d2f44f6f44ac60f7",
-    "dictionary_url": "https://www.onetcenter.org/dictionary/31.0/csv/transferable_skills.html",
+    "dictionary_url": "https://www.onetcenter.org/dictionary/31.1/csv/transferable_skills.html",
     "dictionary_sha256": "b5d38ff9d8aecacfff5075025222182c1af2ee00abc2555c2ddfb60aff081a2d"
   },
   "work_context": {
@@ -517,10 +517,10 @@
       }
     ],
     "rows": 305389,
-    "member": "db_31_0_csv/work_context.csv",
+    "member": "db_31_1_csv/work_context.csv",
     "source_bytes": 52928020,
     "source_sha256": "599f6bff23cbc3e7d8915e25c0167324b1e00c4117bcbcd9a0c754fe47cb4fd7",
-    "dictionary_url": "https://www.onetcenter.org/dictionary/31.0/csv/work_context.html",
+    "dictionary_url": "https://www.onetcenter.org/dictionary/31.1/csv/work_context.html",
     "dictionary_sha256": "7c0ca1f00da176055e3d64b24b89b84a06e2c392b4eddd56046d364a11023b83"
   },
   "content_model_reference": {
@@ -551,10 +551,10 @@
       }
     ],
     "rows": 3006,
-    "member": "db_31_0_csv/content_model_reference.csv",
-    "source_bytes": 235856,
-    "source_sha256": "370033744006dbd5df048431d42a402f6741a00a229b6d0f4e4f4249b6399c04",
-    "dictionary_url": "https://www.onetcenter.org/dictionary/31.0/csv/content_model_reference.html",
+    "member": "db_31_1_csv/content_model_reference.csv",
+    "source_bytes": 235854,
+    "source_sha256": "cd9d11fa9a390e5c062d129fcad8c40caaa4035f0f1c183f2d57b26dbac54107",
+    "dictionary_url": "https://www.onetcenter.org/dictionary/31.1/csv/content_model_reference.html",
     "dictionary_sha256": "94b6454f54499daf766f74bb7d3a29d257ab0e6d32a452f7cd4c02a8ce06947f"
   },
   "scales_reference": {
@@ -593,10 +593,10 @@
       }
     ],
     "rows": 33,
-    "member": "db_31_0_csv/scales_reference.csv",
+    "member": "db_31_1_csv/scales_reference.csv",
     "source_bytes": 1006,
     "source_sha256": "bcba23858ce21ecaacbde303a8993e35d46724b4afb8c9ec2b10e04f42adcfc9",
-    "dictionary_url": "https://www.onetcenter.org/dictionary/31.0/csv/scales_reference.html",
+    "dictionary_url": "https://www.onetcenter.org/dictionary/31.1/csv/scales_reference.html",
     "dictionary_sha256": "5eadd477c4ee44a865ed06da86226544ea1be457d4d3b07510a438263dbed528"
   },
   "level_scale_anchors": {
@@ -651,10 +651,10 @@
       }
     ],
     "rows": 483,
-    "member": "db_31_0_csv/level_scale_anchors.csv",
+    "member": "db_31_1_csv/level_scale_anchors.csv",
     "source_bytes": 45629,
     "source_sha256": "7205657fb54280827d6902b94e06f95ef0b9ed10f1f9f8ed3f02779d4c7a9573",
-    "dictionary_url": "https://www.onetcenter.org/dictionary/31.0/csv/level_scale_anchors.html",
+    "dictionary_url": "https://www.onetcenter.org/dictionary/31.1/csv/level_scale_anchors.html",
     "dictionary_sha256": "c8a8745ded955167ef85e2588abe91627bffe0a123259f34e933e534b577011e"
   },
   "work_context_categories": {
@@ -709,10 +709,10 @@
       }
     ],
     "rows": 281,
-    "member": "db_31_0_csv/work_context_categories.csv",
+    "member": "db_31_1_csv/work_context_categories.csv",
     "source_bytes": 30453,
     "source_sha256": "1a6ca4b051a94aad61b931c06bc62d16a5527cd4009a94b9effa3d470399ca4a",
-    "dictionary_url": "https://www.onetcenter.org/dictionary/31.0/csv/work_context_categories.html",
+    "dictionary_url": "https://www.onetcenter.org/dictionary/31.1/csv/work_context_categories.html",
     "dictionary_sha256": "a26ad6bcf3186f72581ee22d049c361b9b64178e21e1fd1977b1d5118d976c05"
   },
   "occupation_level_metadata": {
@@ -775,10 +775,10 @@
       }
     ],
     "rows": 32280,
-    "member": "db_31_0_csv/occupation_level_metadata.csv",
+    "member": "db_31_1_csv/occupation_level_metadata.csv",
     "source_bytes": 3780340,
     "source_sha256": "91b939ab752663ab727c35ba1aef23923eae0dd54102d50fce215f163e606a60",
-    "dictionary_url": "https://www.onetcenter.org/dictionary/31.0/csv/occupation_level_metadata.html",
+    "dictionary_url": "https://www.onetcenter.org/dictionary/31.1/csv/occupation_level_metadata.html",
     "dictionary_sha256": "5f8c36d0ddf61e5de40311e2f078ff16dcaaa204f8e93ebce9e3429136b86143"
   },
   "survey_booklet_locations": {
@@ -825,10 +825,10 @@
       }
     ],
     "rows": 211,
-    "member": "db_31_0_csv/survey_booklet_locations.csv",
+    "member": "db_31_1_csv/survey_booklet_locations.csv",
     "source_bytes": 13365,
     "source_sha256": "13e36d83dcab3cc8a43ede45dbb583bfaad5e3f2630896a1798ae9ad4b3fe61a",
-    "dictionary_url": "https://www.onetcenter.org/dictionary/31.0/csv/survey_booklet_locations.html",
+    "dictionary_url": "https://www.onetcenter.org/dictionary/31.1/csv/survey_booklet_locations.html",
     "dictionary_sha256": "4863b9d61818cd8714c82cdae7921358316822402b6e06bb40c7f649f46cb104"
   }
 }
