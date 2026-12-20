@@ -1,5 +1,5 @@
 {
-  "artifact_sha256": "b7908bb82e50d4aa0310a6400e2193e2b11946a9d663ff2c8f1171037585c11b",
+  "artifact_sha256": "cf7e234ffef4b188fac5669fb7cc236983370f532edb7f43a274638b8fc9cb14",
   "examples": [
     {
       "query": "SELECT onet_soc_code,title,data_value AS mean_exposure,lower_ci_bound,upper_ci_bound,\n       n,update_date,domain_source\nFROM v_work_context_means\nWHERE element_id='4.C.2.c.1.b' AND scale_id='CX' AND recommend_suppress='N'\nORDER BY data_value DESC,onet_soc_code LIMIT 15",

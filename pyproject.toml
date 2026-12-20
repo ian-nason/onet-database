@@ -1,7 +1,7 @@
 [project]
 name = "onet-database"
 version = "0.1.0"
-description = "Audited O*NET 31.0 occupations, skills and work-context DuckDB subset"
+description = "Audited O*NET 31.1 occupations, skills and work-context DuckDB subset"
 requires-python = ">=3.10"
 dependencies = ["duckdb==1.5.5", "datapond-build"]
 

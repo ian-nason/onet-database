@@ -1,0 +1,1323 @@
+{
+  "snapshot_kind": "Immutable local evidence recorded at the 31.1 refresh, before publication; every status and path inside evidence_snapshot describes that historical snapshot, not the current hosting state.",
+  "snapshot_recorded_utc": "2026-12-20T17:44:30.620232+00:00",
+  "evidence_snapshot": {
+    "build": {
+      "status": "validated_local_not_published",
+      "release": "31.1",
+      "built_at_utc": "2026-12-20T17:43:20.604122+00:00",
+      "duckdb": "1.5.5",
+      "archive": {
+        "url": "https://www.onetcenter.org/dl_files/database/db_31_1_csv.zip",
+        "bytes": 16239249,
+        "sha256": "34cc83255d3b112094f404470b2b122dee955261c56fed4a5fc7271ec3edb9cf",
+        "headers": {
+          "Content-Length": "16239249",
+          "Last-Modified": "Tue, 15 Dec 2026 05:13:43 GMT",
+          "ETag": "\"6b20cc87-f7ca91\""
+        }
+      },
+      "database_bytes": 11546624,
+      "database_sha256": "cf7e234ffef4b188fac5669fb7cc236983370f532edb7f43a274638b8fc9cb14",
+      "rows": 468883,
+      "data_tables": 12,
+      "dictionary_columns": 89,
+      "validation": {
+        "occupation_data: keys": 0,
+        "occupation_data: required onet_soc_code": 0,
+        "occupation_data: required title": 0,
+        "occupation_data: required description": 0,
+        "job_titles: keys": 0,
+        "job_titles: required onet_soc_code": 0,
+        "job_titles: required title": 0,
+        "job_titles: required job_title": 0,
+        "job_titles: required sources": 0,
+        "job_titles: occupation/title": 0,
+        "sample_of_reported_titles: keys": 0,
+        "sample_of_reported_titles: required onet_soc_code": 0,
+        "sample_of_reported_titles: required title": 0,
+        "sample_of_reported_titles: required reported_job_title": 0,
+        "sample_of_reported_titles: required shown_in_my_next_move": 0,
+        "sample_of_reported_titles: occupation/title": 0,
+        "essential_skills: keys": 0,
+        "essential_skills: required onet_soc_code": 0,
+        "essential_skills: required title": 0,
+        "essential_skills: required element_id": 0,
+        "essential_skills: required element_name": 0,
+        "essential_skills: required scale_id": 0,
+        "essential_skills: required scale_name": 0,
+        "essential_skills: required data_value": 0,
+        "essential_skills: required update_date": 0,
+        "essential_skills: required domain_source": 0,
+        "essential_skills: occupation/title": 0,
+        "essential_skills: element_id": 0,
+        "essential_skills: scale_id": 0,
+        "transferable_skills: keys": 0,
+        "transferable_skills: required onet_soc_code": 0,
+        "transferable_skills: required title": 0,
+        "transferable_skills: required element_id": 0,
+        "transferable_skills: required element_name": 0,
+        "transferable_skills: required scale_id": 0,
+        "transferable_skills: required scale_name": 0,
+        "transferable_skills: required data_value": 0,
+        "transferable_skills: required update_date": 0,
+        "transferable_skills: required domain_source": 0,
+        "transferable_skills: occupation/title": 0,
+        "transferable_skills: element_id": 0,
+        "transferable_skills: scale_id": 0,
+        "work_context: keys": 0,
+        "work_context: required onet_soc_code": 0,
+        "work_context: required title": 0,
+        "work_context: required element_id": 0,
+        "work_context: required element_name": 0,
+        "work_context: required scale_id": 0,
+        "work_context: required scale_name": 0,
+        "work_context: required data_value": 0,
+        "work_context: required update_date": 0,
+        "work_context: required domain_source": 0,
+        "work_context: occupation/title": 0,
+        "work_context: element_id": 0,
+        "work_context: scale_id": 0,
+        "content_model_reference: keys": 0,
+        "content_model_reference: required element_id": 0,
+        "content_model_reference: required element_name": 0,
+        "scales_reference: keys": 0,
+        "scales_reference: required scale_id": 0,
+        "scales_reference: required scale_name": 0,
+        "scales_reference: required minimum": 0,
+        "scales_reference: required maximum": 0,
+        "level_scale_anchors: keys": 0,
+        "level_scale_anchors: required element_id": 0,
+        "level_scale_anchors: required element_name": 0,
+        "level_scale_anchors: required scale_id": 0,
+        "level_scale_anchors: required scale_name": 0,
+        "level_scale_anchors: required anchor_value": 0,
+        "level_scale_anchors: required anchor_description": 0,
+        "level_scale_anchors: element_id": 0,
+        "level_scale_anchors: scale_id": 0,
+        "work_context_categories: keys": 0,
+        "work_context_categories: required element_id": 0,
+        "work_context_categories: required element_name": 0,
+        "work_context_categories: required scale_id": 0,
+        "work_context_categories: required scale_name": 0,
+        "work_context_categories: required category": 0,
+        "work_context_categories: required category_description": 0,
+        "work_context_categories: element_id": 0,
+        "work_context_categories: scale_id": 0,
+        "occupation_level_metadata: keys": 0,
+        "occupation_level_metadata: required onet_soc_code": 0,
+        "occupation_level_metadata: required title": 0,
+        "occupation_level_metadata: required item": 0,
+        "occupation_level_metadata: required update_date": 0,
+        "occupation_level_metadata: occupation/title": 0,
+        "survey_booklet_locations: keys": 0,
+        "survey_booklet_locations: required element_id": 0,
+        "survey_booklet_locations: required element_name": 0,
+        "survey_booklet_locations: required survey_item_number": 0,
+        "survey_booklet_locations: required scale_id": 0,
+        "survey_booklet_locations: required scale_name": 0,
+        "survey_booklet_locations: element_id": 0,
+        "survey_booklet_locations: scale_id": 0,
+        "essential_skills: scales": 0,
+        "essential_skills: flags": 0,
+        "essential_skills: uncertainty": 0,
+        "transferable_skills: scales": 0,
+        "transferable_skills: flags": 0,
+        "transferable_skills: uncertainty": 0,
+        "work_context: scales": 0,
+        "work_context: flags": 0,
+        "work_context: uncertainty": 0,
+        "context category labels": 0,
+        "context grain": 0,
+        "skill domain overlap": 0
+      },
+      "source_comparison": {
+        "occupation_data": {
+          "rows": 1016,
+          "all_cells_equal": true,
+          "typed_rows_sha256": "fb1e55ac94e46cfca5822da998c9c08b0af908ab17f8eed6c0fa9eb9e851f5a9",
+          "null_counts": {
+            "onet_soc_code": 0,
+            "title": 0,
+            "description": 0
+          },
+          "samples": [
+            {
+              "record": 1,
+              "source": [
+                "11-1011.00",
+                "Chief Executives",
+                "Determine and formulate policies and provide overall direction of companies or private and public sector organizations within guidelines set up by a board of directors or similar governing body. Plan, direct, or coordinate operational activities at the highest level of management with the help of subordinate executives and staff managers."
+              ],
+              "typed": [
+                "11-1011.00",
+                "Chief Executives",
+                "Determine and formulate policies and provide overall direction of companies or private and public sector organizations within guidelines set up by a board of directors or similar governing body. Plan, direct, or coordinate operational activities at the highest level of management with the help of subordinate executives and staff managers."
+              ]
+            },
+            {
+              "record": 508,
+              "source": [
+                "31-1121.00",
+                "Home Health Aides",
+                "Monitor the health status of an individual with disabilities or illness, and address their health-related needs, such as changing bandages, dressing wounds, or administering medication. Work is performed under the direction of offsite or intermittent onsite licensed nursing staff. Provide assistance with routine healthcare tasks or activities of daily living, such as feeding, bathing, toileting, or ambulation. May also help with tasks such as preparing meals, doing light housekeeping, and doing laundry depending on the patient's abilities."
+              ],
+              "typed": [
+                "31-1121.00",
+                "Home Health Aides",
+                "Monitor the health status of an individual with disabilities or illness, and address their health-related needs, such as changing bandages, dressing wounds, or administering medication. Work is performed under the direction of offsite or intermittent onsite licensed nursing staff. Provide assistance with routine healthcare tasks or activities of daily living, such as feeding, bathing, toileting, or ambulation. May also help with tasks such as preparing meals, doing light housekeeping, and doing laundry depending on the patient's abilities."
+              ]
+            },
+            {
+              "record": 1016,
+              "source": [
+                "55-3019.00",
+                "Military Enlisted Tactical Operations and Air/Weapons Specialists and Crew Members, All Other",
+                "All military enlisted tactical operations and air/weapons specialists and crewmembers not listed separately."
+              ],
+              "typed": [
+                "55-3019.00",
+                "Military Enlisted Tactical Operations and Air/Weapons Specialists and Crew Members, All Other",
+                "All military enlisted tactical operations and air/weapons specialists and crewmembers not listed separately."
+              ]
+            }
+          ]
+        },
+        "job_titles": {
+          "rows": 54295,
+          "all_cells_equal": true,
+          "typed_rows_sha256": "d223464c5c8692eff8eaabff124e50766d37a10aebb788db16b3df035b7b140c",
+          "null_counts": {
+            "onet_soc_code": 0,
+            "title": 0,
+            "job_title": 0,
+            "short_title": 49840,
+            "sources": 0
+          },
+          "samples": [
+            {
+              "record": 1,
+              "source": [
+                "11-1011.00",
+                "Chief Executives",
+                "Aeronautics Commission Director",
+                "",
+                "08"
+              ],
+              "typed": [
+                "11-1011.00",
+                "Chief Executives",
+                "Aeronautics Commission Director",
+                null,
+                "08"
+              ]
+            },
+            {
+              "record": 27147,
+              "source": [
+                "45-2092.00",
+                "Farmworkers and Laborers, Crop, Nursery, and Greenhouse",
+                "Propagation Worker",
+                "",
+                "02"
+              ],
+              "typed": [
+                "45-2092.00",
+                "Farmworkers and Laborers, Crop, Nursery, and Greenhouse",
+                "Propagation Worker",
+                null,
+                "02"
+              ]
+            },
+            {
+              "record": 54295,
+              "source": [
+                "55-3019.00",
+                "Military Enlisted Tactical Operations and Air/Weapons Specialists and Crew Members, All Other",
+                "Unattended Ground Sensor Specialist",
+                "",
+                "08"
+              ],
+              "typed": [
+                "55-3019.00",
+                "Military Enlisted Tactical Operations and Air/Weapons Specialists and Crew Members, All Other",
+                "Unattended Ground Sensor Specialist",
+                null,
+                "08"
+              ]
+            }
+          ]
+        },
+        "sample_of_reported_titles": {
+          "rows": 8189,
+          "all_cells_equal": true,
+          "typed_rows_sha256": "2ac667ce10874618ec2f7361ecf4ceb48c2d35e174c1e77dac1fe31de8c5b60e",
+          "null_counts": {
+            "onet_soc_code": 0,
+            "title": 0,
+            "reported_job_title": 0,
+            "shown_in_my_next_move": 0
+          },
+          "samples": [
+            {
+              "record": 1,
+              "source": [
+                "11-1011.00",
+                "Chief Executives",
+                "CEO (Chief Executive Officer)",
+                "Y"
+              ],
+              "typed": [
+                "11-1011.00",
+                "Chief Executives",
+                "CEO (Chief Executive Officer)",
+                "Y"
+              ]
+            },
+            {
+              "record": 4094,
+              "source": [
+                "31-2011.00",
+                "Occupational Therapy Assistants",
+                "Certified Occupational Assistant",
+                "N"
+              ],
+              "typed": [
+                "31-2011.00",
+                "Occupational Therapy Assistants",
+                "Certified Occupational Assistant",
+                "N"
+              ]
+            },
+            {
+              "record": 8189,
+              "source": [
+                "53-7121.00",
+                "Tank Car, Truck, and Ship Loaders",
+                "Truck Loader",
+                "Y"
+              ],
+              "typed": [
+                "53-7121.00",
+                "Tank Car, Truck, and Ship Loaders",
+                "Truck Loader",
+                "Y"
+              ]
+            }
+          ]
+        },
+        "essential_skills": {
+          "rows": 18200,
+          "all_cells_equal": true,
+          "typed_rows_sha256": "52ffe546c16e63434efb3e5707c2b030142e4ddd5d30d65f7376d75713fd270d",
+          "null_counts": {
+            "onet_soc_code": 0,
+            "title": 0,
+            "element_id": 0,
+            "element_name": 0,
+            "scale_id": 0,
+            "scale_name": 0,
+            "data_value": 0,
+            "n": 0,
+            "standard_error": 0,
+            "lower_ci_bound": 0,
+            "upper_ci_bound": 0,
+            "recommend_suppress": 0,
+            "not_relevant": 9100,
+            "update_date": 0,
+            "domain_source": 0
+          },
+          "samples": [
+            {
+              "record": 1,
+              "source": [
+                "11-1011.00",
+                "Chief Executives",
+                "2.A.1.a",
+                "Reading Comprehension",
+                "IM",
+                "Importance",
+                "4.12",
+                "8",
+                "0.1250",
+                "3.8800",
+                "4.3700",
+                "N",
+                "",
+                "08/2023",
+                "Analyst"
+              ],
+              "typed": [
+                "11-1011.00",
+                "Chief Executives",
+                "2.A.1.a",
+                "Reading Comprehension",
+                "IM",
+                "Importance",
+                "4.12",
+                8,
+                "0.1250",
+                "3.8800",
+                "4.3700",
+                "N",
+                null,
+                "08/2023",
+                "Analyst"
+              ]
+            },
+            {
+              "record": 9100,
+              "source": [
+                "29-9092.00",
+                "Genetic Counselors",
+                "2.A.2.d",
+                "Monitoring",
+                "LV",
+                "Level",
+                "3.00",
+                "8",
+                "0.0000",
+                "3.0000",
+                "3.0000",
+                "N",
+                "N",
+                "08/2026",
+                "Analyst"
+              ],
+              "typed": [
+                "29-9092.00",
+                "Genetic Counselors",
+                "2.A.2.d",
+                "Monitoring",
+                "LV",
+                "Level",
+                "3.00",
+                8,
+                "0.0000",
+                "3.0000",
+                "3.0000",
+                "N",
+                "N",
+                "08/2026",
+                "Analyst"
+              ]
+            },
+            {
+              "record": 18200,
+              "source": [
+                "53-7121.00",
+                "Tank Car, Truck, and Ship Loaders",
+                "2.A.2.d",
+                "Monitoring",
+                "LV",
+                "Level",
+                "3.12",
+                "8",
+                "0.1250",
+                "2.8800",
+                "3.3700",
+                "N",
+                "N",
+                "08/2019",
+                "Analyst"
+              ],
+              "typed": [
+                "53-7121.00",
+                "Tank Car, Truck, and Ship Loaders",
+                "2.A.2.d",
+                "Monitoring",
+                "LV",
+                "Level",
+                "3.12",
+                8,
+                "0.1250",
+                "2.8800",
+                "3.3700",
+                "N",
+                "N",
+                "08/2019",
+                "Analyst"
+              ]
+            }
+          ]
+        },
+        "transferable_skills": {
+          "rows": 45500,
+          "all_cells_equal": true,
+          "typed_rows_sha256": "c3da057f6bfa83cc9b70526a94aadb573cf387c4bfb42bcb86ca65b4401fbe11",
+          "null_counts": {
+            "onet_soc_code": 0,
+            "title": 0,
+            "element_id": 0,
+            "element_name": 0,
+            "scale_id": 0,
+            "scale_name": 0,
+            "data_value": 0,
+            "n": 0,
+            "standard_error": 0,
+            "lower_ci_bound": 0,
+            "upper_ci_bound": 0,
+            "recommend_suppress": 0,
+            "not_relevant": 22750,
+            "update_date": 0,
+            "domain_source": 0
+          },
+          "samples": [
+            {
+              "record": 1,
+              "source": [
+                "11-1011.00",
+                "Chief Executives",
+                "2.B.1.a",
+                "Social Perceptiveness",
+                "IM",
+                "Importance",
+                "4.12",
+                "8",
+                "0.1250",
+                "3.8800",
+                "4.3700",
+                "N",
+                "",
+                "08/2023",
+                "Analyst"
+              ],
+              "typed": [
+                "11-1011.00",
+                "Chief Executives",
+                "2.B.1.a",
+                "Social Perceptiveness",
+                "IM",
+                "Importance",
+                "4.12",
+                8,
+                "0.1250",
+                "3.8800",
+                "4.3700",
+                "N",
+                null,
+                "08/2023",
+                "Analyst"
+              ]
+            },
+            {
+              "record": 22750,
+              "source": [
+                "29-9092.00",
+                "Genetic Counselors",
+                "2.B.5.d",
+                "Management of Personnel Resources",
+                "LV",
+                "Level",
+                "2.75",
+                "8",
+                "0.1637",
+                "2.4292",
+                "3.0708",
+                "N",
+                "N",
+                "08/2026",
+                "Analyst"
+              ],
+              "typed": [
+                "29-9092.00",
+                "Genetic Counselors",
+                "2.B.5.d",
+                "Management of Personnel Resources",
+                "LV",
+                "Level",
+                "2.75",
+                8,
+                "0.1637",
+                "2.4292",
+                "3.0708",
+                "N",
+                "N",
+                "08/2026",
+                "Analyst"
+              ]
+            },
+            {
+              "record": 45500,
+              "source": [
+                "53-7121.00",
+                "Tank Car, Truck, and Ship Loaders",
+                "2.B.5.d",
+                "Management of Personnel Resources",
+                "LV",
+                "Level",
+                "2.75",
+                "8",
+                "0.1637",
+                "2.4292",
+                "3.0708",
+                "N",
+                "N",
+                "08/2019",
+                "Analyst"
+              ],
+              "typed": [
+                "53-7121.00",
+                "Tank Car, Truck, and Ship Loaders",
+                "2.B.5.d",
+                "Management of Personnel Resources",
+                "LV",
+                "Level",
+                "2.75",
+                8,
+                "0.1637",
+                "2.4292",
+                "3.0708",
+                "N",
+                "N",
+                "08/2019",
+                "Analyst"
+              ]
+            }
+          ]
+        },
+        "work_context": {
+          "rows": 305389,
+          "all_cells_equal": true,
+          "typed_rows_sha256": "a1315a921b6dd56f16401976e12b2d692e3cfb91a6f5bb1799fff952e692555f",
+          "null_counts": {
+            "onet_soc_code": 0,
+            "title": 0,
+            "element_id": 0,
+            "element_name": 0,
+            "scale_id": 0,
+            "scale_name": 0,
+            "category": 51927,
+            "data_value": 0,
+            "n": 513,
+            "standard_error": 84337,
+            "lower_ci_bound": 127478,
+            "upper_ci_bound": 127478,
+            "recommend_suppress": 83881,
+            "not_relevant": 305389,
+            "update_date": 0,
+            "domain_source": 0
+          },
+          "samples": [
+            {
+              "record": 1,
+              "source": [
+                "11-1011.00",
+                "Chief Executives",
+                "4.C.1.a.2.c",
+                "Public Speaking",
+                "CX",
+                "Context",
+                "",
+                "3.07",
+                "37",
+                "0.2851",
+                "2.4923",
+                "3.6486",
+                "N",
+                "",
+                "08/2023",
+                "Incumbent"
+              ],
+              "typed": [
+                "11-1011.00",
+                "Chief Executives",
+                "4.C.1.a.2.c",
+                "Public Speaking",
+                "CX",
+                "Context",
+                null,
+                "3.07",
+                37,
+                "0.2851",
+                "2.4923",
+                "3.6486",
+                "N",
+                null,
+                "08/2023",
+                "Incumbent"
+              ]
+            },
+            {
+              "record": 152694,
+              "source": [
+                "29-9093.00",
+                "Surgical Assistants",
+                "4.C.2.d.1.i",
+                "Spend Time Making Repetitive Motions",
+                "CXP",
+                "Context (Categories 1-5)",
+                "5",
+                "75.74",
+                "13",
+                "14.7398",
+                "35.2205",
+                "94.7145",
+                "N",
+                "",
+                "08/2026",
+                "Incumbent"
+              ],
+              "typed": [
+                "29-9093.00",
+                "Surgical Assistants",
+                "4.C.2.d.1.i",
+                "Spend Time Making Repetitive Motions",
+                "CXP",
+                "Context (Categories 1-5)",
+                5,
+                "75.74",
+                13,
+                "14.7398",
+                "35.2205",
+                "94.7145",
+                "N",
+                null,
+                "08/2026",
+                "Incumbent"
+              ]
+            },
+            {
+              "record": 305389,
+              "source": [
+                "53-7121.00",
+                "Tank Car, Truck, and Ship Loaders",
+                "4.C.3.d.8",
+                "Duration of Typical Work Week",
+                "CTP",
+                "Context (Categories 1-3)",
+                "3",
+                "82.44",
+                "32",
+                "9.8350",
+                "54.0119",
+                "94.9383",
+                "N",
+                "",
+                "08/2019",
+                "Incumbent"
+              ],
+              "typed": [
+                "53-7121.00",
+                "Tank Car, Truck, and Ship Loaders",
+                "4.C.3.d.8",
+                "Duration of Typical Work Week",
+                "CTP",
+                "Context (Categories 1-3)",
+                3,
+                "82.44",
+                32,
+                "9.8350",
+                "54.0119",
+                "94.9383",
+                "N",
+                null,
+                "08/2019",
+                "Incumbent"
+              ]
+            }
+          ]
+        },
+        "content_model_reference": {
+          "rows": 3006,
+          "all_cells_equal": true,
+          "typed_rows_sha256": "d9a854a08ee587b56d458b763d77ed4337bf9f651895b6c9716945e7b69dfc8b",
+          "null_counts": {
+            "element_id": 0,
+            "element_name": 0,
+            "description": 2419
+          },
+          "samples": [
+            {
+              "record": 1,
+              "source": [
+                "1",
+                "Worker Characteristics",
+                "Personal traits and abilities that affect how people learn and perform at work."
+              ],
+              "typed": [
+                "1",
+                "Worker Characteristics",
+                "Personal traits and abilities that affect how people learn and perform at work."
+              ]
+            },
+            {
+              "record": 1503,
+              "source": [
+                "4.A.3.a.1.q.8",
+                "Irrigate lawns, trees, or plants.",
+                ""
+              ],
+              "typed": [
+                "4.A.3.a.1.q.8",
+                "Irrigate lawns, trees, or plants.",
+                null
+              ]
+            },
+            {
+              "record": 3006,
+              "source": [
+                "6.B.1",
+                "Occupational Projections",
+                "Projections of future economic conditions and labor force characteristics of occupations"
+              ],
+              "typed": [
+                "6.B.1",
+                "Occupational Projections",
+                "Projections of future economic conditions and labor force characteristics of occupations"
+              ]
+            }
+          ]
+        },
+        "scales_reference": {
+          "rows": 33,
+          "all_cells_equal": true,
+          "typed_rows_sha256": "b39098b094e0e1b9ac4734c93e8b6712f7ea2dccbfad3473e910a0bdd8f52428",
+          "null_counts": {
+            "scale_id": 0,
+            "scale_name": 0,
+            "minimum": 0,
+            "maximum": 0
+          },
+          "samples": [
+            {
+              "record": 1,
+              "source": [
+                "AO",
+                "Automation",
+                "1",
+                "5"
+              ],
+              "typed": [
+                "AO",
+                "Automation",
+                1,
+                5
+              ]
+            },
+            {
+              "record": 16,
+              "source": [
+                "IM",
+                "Importance",
+                "1",
+                "5"
+              ],
+              "typed": [
+                "IM",
+                "Importance",
+                1,
+                5
+              ]
+            },
+            {
+              "record": 33,
+              "source": [
+                "WS",
+                "Work Schedule",
+                "1",
+                "3"
+              ],
+              "typed": [
+                "WS",
+                "Work Schedule",
+                1,
+                3
+              ]
+            }
+          ]
+        },
+        "level_scale_anchors": {
+          "rows": 483,
+          "all_cells_equal": true,
+          "typed_rows_sha256": "84cfc22df144293d41d9ac7e35e2e76642a2835324ccaa0f6e77be3ee0e0ad26",
+          "null_counts": {
+            "element_id": 0,
+            "element_name": 0,
+            "scale_id": 0,
+            "scale_name": 0,
+            "anchor_value": 0,
+            "anchor_description": 0
+          },
+          "samples": [
+            {
+              "record": 1,
+              "source": [
+                "1.A.1.a.1",
+                "Oral Comprehension",
+                "LV",
+                "Level",
+                "2",
+                "Understand a television commercial"
+              ],
+              "typed": [
+                "1.A.1.a.1",
+                "Oral Comprehension",
+                "LV",
+                "Level",
+                2,
+                "Understand a television commercial"
+              ]
+            },
+            {
+              "record": 241,
+              "source": [
+                "2.B.4.e",
+                "Judgment and Decision Making",
+                "LV",
+                "Level",
+                "2",
+                "Decide how scheduling a break will affect work flow"
+              ],
+              "typed": [
+                "2.B.4.e",
+                "Judgment and Decision Making",
+                "LV",
+                "Level",
+                2,
+                "Decide how scheduling a break will affect work flow"
+              ]
+            },
+            {
+              "record": 483,
+              "source": [
+                "4.A.4.c.3",
+                "Monitoring and Controlling Resources",
+                "LV",
+                "Level",
+                "7",
+                "Serve as a financial executive in charge of a large company's budget"
+              ],
+              "typed": [
+                "4.A.4.c.3",
+                "Monitoring and Controlling Resources",
+                "LV",
+                "Level",
+                7,
+                "Serve as a financial executive in charge of a large company's budget"
+              ]
+            }
+          ]
+        },
+        "work_context_categories": {
+          "rows": 281,
+          "all_cells_equal": true,
+          "typed_rows_sha256": "5687425314138ec609468faf222ee03b9aa5524aad743f43faae132c932b669f",
+          "null_counts": {
+            "element_id": 0,
+            "element_name": 0,
+            "scale_id": 0,
+            "scale_name": 0,
+            "category": 0,
+            "category_description": 0
+          },
+          "samples": [
+            {
+              "record": 1,
+              "source": [
+                "4.C.1.a.2.c",
+                "Public Speaking",
+                "CXP",
+                "Context (Categories 1-5)",
+                "1",
+                "Never"
+              ],
+              "typed": [
+                "4.C.1.a.2.c",
+                "Public Speaking",
+                "CXP",
+                "Context (Categories 1-5)",
+                1,
+                "Never"
+              ]
+            },
+            {
+              "record": 140,
+              "source": [
+                "4.C.2.c.1.a",
+                "Exposed to Radiation",
+                "CXP",
+                "Context (Categories 1-5)",
+                "5",
+                "Every day"
+              ],
+              "typed": [
+                "4.C.2.c.1.a",
+                "Exposed to Radiation",
+                "CXP",
+                "Context (Categories 1-5)",
+                5,
+                "Every day"
+              ]
+            },
+            {
+              "record": 281,
+              "source": [
+                "4.C.3.d.8",
+                "Duration of Typical Work Week",
+                "CTP",
+                "Context (Categories 1-3)",
+                "3",
+                "More than 40 hours"
+              ],
+              "typed": [
+                "4.C.3.d.8",
+                "Duration of Typical Work Week",
+                "CTP",
+                "Context (Categories 1-3)",
+                3,
+                "More than 40 hours"
+              ]
+            }
+          ]
+        },
+        "occupation_level_metadata": {
+          "rows": 32280,
+          "all_cells_equal": true,
+          "typed_rows_sha256": "22907c6c58d36f36165c57705b42d895ccc7c69aa7ccb2e4d21bcd682b96831e",
+          "null_counts": {
+            "onet_soc_code": 0,
+            "title": 0,
+            "item": 0,
+            "response": 4668,
+            "n": 3766,
+            "percent": 902,
+            "update_date": 0
+          },
+          "samples": [
+            {
+              "record": 1,
+              "source": [
+                "11-1011.00",
+                "Chief Executives",
+                "Data Collection Mode",
+                "Paper",
+                "95",
+                "18.9",
+                "08/2023"
+              ],
+              "typed": [
+                "11-1011.00",
+                "Chief Executives",
+                "Data Collection Mode",
+                "Paper",
+                95,
+                "18.9",
+                "08/2023"
+              ]
+            },
+            {
+              "record": 16140,
+              "source": [
+                "39-3012.00",
+                "Gambling and Sports Book Writers and Runners",
+                "Industry Division (Major Group Codes (SIC) within Division in parentheses)",
+                "Manufacturing (20-39)",
+                "25",
+                "0.0",
+                "08/2026"
+              ],
+              "typed": [
+                "39-3012.00",
+                "Gambling and Sports Book Writers and Runners",
+                "Industry Division (Major Group Codes (SIC) within Division in parentheses)",
+                "Manufacturing (20-39)",
+                25,
+                "0.0",
+                "08/2026"
+              ]
+            },
+            {
+              "record": 32280,
+              "source": [
+                "53-7121.00",
+                "Tank Car, Truck, and Ship Loaders",
+                "Total Completed Questionnaires",
+                "",
+                "86",
+                "",
+                "08/2019"
+              ],
+              "typed": [
+                "53-7121.00",
+                "Tank Car, Truck, and Ship Loaders",
+                "Total Completed Questionnaires",
+                null,
+                86,
+                null,
+                "08/2019"
+              ]
+            }
+          ]
+        },
+        "survey_booklet_locations": {
+          "rows": 211,
+          "all_cells_equal": true,
+          "typed_rows_sha256": "4e2fa87c2947b73bf2585e713051ccb6a49a75bdabbf81aff0071e9586b0b22c",
+          "null_counts": {
+            "element_id": 0,
+            "element_name": 0,
+            "survey_item_number": 0,
+            "scale_id": 0,
+            "scale_name": 0
+          },
+          "samples": [
+            {
+              "record": 1,
+              "source": [
+                "2.C.1.a",
+                "Administration and Management",
+                "KN01",
+                "IM",
+                "Importance"
+              ],
+              "typed": [
+                "2.C.1.a",
+                "Administration and Management",
+                "KN01",
+                "IM",
+                "Importance"
+              ]
+            },
+            {
+              "record": 105,
+              "source": [
+                "4.A.3.a.2",
+                "Handling and Moving Objects",
+                "GW17",
+                "IM",
+                "Importance"
+              ],
+              "typed": [
+                "4.A.3.a.2",
+                "Handling and Moving Objects",
+                "GW17",
+                "IM",
+                "Importance"
+              ]
+            },
+            {
+              "record": 211,
+              "source": [
+                "4.C.3.d.8",
+                "Duration of Typical Work Week",
+                "WC25",
+                "HW",
+                "Hours Per Week"
+              ],
+              "typed": [
+                "4.C.3.d.8",
+                "Duration of Typical Work Week",
+                "WC25",
+                "HW",
+                "Hours Per Week"
+              ]
+            }
+          ]
+        }
+      },
+      "all_cells_reverified_after_read_only_reopen": true,
+      "build_input_sha256": {
+        "onet.py": "e77592948f41ba59f2f87f9aaeac576e7bb3b8fc1e48316045e5804d656f5af1",
+        "schema.json": "4f4215faf855ec7e5147da50ab45bed358c47974402f0d319ac62afe8ce0c425",
+        "source-lock.json": "8718cec896de72a205202a05bc50d715fa235f338c4c0c3fe1d273f977d4d8fa",
+        "pyproject.toml": "021b672d5b18ac854be59b52362ece6c5e0ec27278db8a3134e0e235d64af8d0"
+      }
+    },
+    "source_lock": {
+      "release": "31.1",
+      "archive": {
+        "url": "https://www.onetcenter.org/dl_files/database/db_31_1_csv.zip",
+        "bytes": 16239249,
+        "sha256": "34cc83255d3b112094f404470b2b122dee955261c56fed4a5fc7271ec3edb9cf",
+        "headers": {
+          "Content-Length": "16239249",
+          "Last-Modified": "Tue, 15 Dec 2026 05:13:43 GMT",
+          "ETag": "\"6b20cc87-f7ca91\""
+        }
+      },
+      "retrieved_at_utc": "2026-12-20T17:39:50+00:00",
+      "documentation_snapshots": [
+        {
+          "name": "appendix_analyst.html",
+          "sha256": "1284f09fe1f0b3699c1b67e1d1697bcb6b7d7e1199d060b7424398bcf1d821a0",
+          "bytes": 39179,
+          "role": "local source documentation evidence (31.1 pages, retrieved 2026-12-20); excluded from public source payload"
+        },
+        {
+          "name": "appendix_incumbent.html",
+          "sha256": "e5ec6ebd1995af460e3f03a8ae9eeb7605087d5de2873b9b5c67af3909c08526",
+          "bytes": 39587,
+          "role": "local source documentation evidence (31.1 pages, retrieved 2026-12-20); excluded from public source payload"
+        },
+        {
+          "name": "appendix_updates.html",
+          "sha256": "b8088c0156da85614398a78bedff4adebdde77552af670cb0e8cd8d26d6ff8a8",
+          "bytes": 39818,
+          "role": "local source documentation evidence (31.1 pages, retrieved 2026-12-20); excluded from public source payload"
+        },
+        {
+          "name": "content_model_reference.html",
+          "sha256": "ed5672e915eedcffa8d3787e13877ab1925a8f9f914da94d295cdfa01c117f90",
+          "bytes": 44664,
+          "role": "local source documentation evidence (31.1 pages, retrieved 2026-12-20); excluded from public source payload"
+        },
+        {
+          "name": "database.html",
+          "sha256": "ece300bb3d3fa0d72c2110a01a2ff8ddf83e3c508ed02d7497f7c905d63d3312",
+          "bytes": 431782,
+          "role": "local source documentation evidence (31.1 pages, retrieved 2026-12-20); excluded from public source payload"
+        },
+        {
+          "name": "essential_skills.html",
+          "sha256": "2dbc141bdeff6f18b9d43a5fb68b86e309c861113c08e3453d6f3ec3905ebf7c",
+          "bytes": 43872,
+          "role": "local source documentation evidence (31.1 pages, retrieved 2026-12-20); excluded from public source payload"
+        },
+        {
+          "name": "job_titles.html",
+          "sha256": "18307adde5e1186ec5346b231d5f969de1bec35e9ed8568656370364d541fa1c",
+          "bytes": 41726,
+          "role": "local source documentation evidence (31.1 pages, retrieved 2026-12-20); excluded from public source payload"
+        },
+        {
+          "name": "level_scale_anchors.html",
+          "sha256": "9d59f28fde3c659d1db7077354a4d8a77e6fedc550c4202ade3c82bc6e666e65",
+          "bytes": 41721,
+          "role": "local source documentation evidence (31.1 pages, retrieved 2026-12-20); excluded from public source payload"
+        },
+        {
+          "name": "license.html",
+          "sha256": "2e58b804926dfa64f53db8f53ed336d0acfda6e6dc58536270857fb93a976715",
+          "bytes": 40675,
+          "role": "local source documentation evidence (31.1 pages, retrieved 2026-12-20); excluded from public source payload"
+        },
+        {
+          "name": "occupation_data.html",
+          "sha256": "ae33096d1239ce0765e7842fe6b8cfbad3757440008396669e86b2dce328d52d",
+          "bytes": 42319,
+          "role": "local source documentation evidence (31.1 pages, retrieved 2026-12-20); excluded from public source payload"
+        },
+        {
+          "name": "occupation_level_metadata.html",
+          "sha256": "42ec0ffb17ca308f3cbed7222de30f17ce9995483a84fe747f3152250351cfc8",
+          "bytes": 41048,
+          "role": "local source documentation evidence (31.1 pages, retrieved 2026-12-20); excluded from public source payload"
+        },
+        {
+          "name": "sample_of_reported_titles.html",
+          "sha256": "32c6f675bd477603dc307b5e6a8efd90d42f43a2df7a37c4ce9af24640582a29",
+          "bytes": 40430,
+          "role": "local source documentation evidence (31.1 pages, retrieved 2026-12-20); excluded from public source payload"
+        },
+        {
+          "name": "scales_reference.html",
+          "sha256": "c32a1e03403a9cfca6410f6993fe0acf401999906000dbab7694b2e3f5fdc954",
+          "bytes": 41647,
+          "role": "local source documentation evidence (31.1 pages, retrieved 2026-12-20); excluded from public source payload"
+        },
+        {
+          "name": "survey_booklet_locations.html",
+          "sha256": "bd818d47bd7bb5abe99b93e293f0d108f0b847656963b48498ef2625ab31e2ee",
+          "bytes": 40984,
+          "role": "local source documentation evidence (31.1 pages, retrieved 2026-12-20); excluded from public source payload"
+        },
+        {
+          "name": "transferable_skills.html",
+          "sha256": "43ef61cebbcb4a7a0e37e7c536f8b6d86b8b9e16c96d8227f73508e8216e5827",
+          "bytes": 44012,
+          "role": "local source documentation evidence (31.1 pages, retrieved 2026-12-20); excluded from public source payload"
+        },
+        {
+          "name": "work_context.html",
+          "sha256": "8b73195c992e7f51e906ec85f80c53515b872324d662df8881e5354f26eb56a8",
+          "bytes": 44420,
+          "role": "local source documentation evidence (31.1 pages, retrieved 2026-12-20); excluded from public source payload"
+        },
+        {
+          "name": "work_context_categories.html",
+          "sha256": "16e7a05300360bc111d8dc98261b6586c279f500e95b5d9a153e8979d4b41f44",
+          "bytes": 41538,
+          "role": "local source documentation evidence (31.1 pages, retrieved 2026-12-20); excluded from public source payload"
+        }
+      ],
+      "release_month": "2026-12",
+      "prior_release": {
+        "release": "31.0",
+        "archive_sha256": "55033fc68b4c13ec23e7f74dc6378660f6e854e75d55d6e333ae0a761d3987cd",
+        "artifact_sha256": "b7908bb82e50d4aa0310a6400e2193e2b11946a9d663ff2c8f1171037585c11b",
+        "immutable_hf_revision": "d0e84bacef02d4477423edbf7468cc3ec8fb79c2",
+        "attach_url": "https://huggingface.co/datasets/Nason/onet-database/resolve/d0e84bacef02d4477423edbf7468cc3ec8fb79c2/onet.duckdb"
+      },
+      "release_notes": {
+        "url": "https://www.onetcenter.org/dictionary/31.1/excel/appendix_updates.html",
+        "summary": "525 occupations updated: Hot Technologies/In Demand software-skill updates; alternate job titles updated for 21 occupations; Career Interest Types to Knowledge and Specific Interest Areas to Knowledge linkage files added. No files removed."
+      }
+    },
+    "runtime": {
+      "python": "3.12.3",
+      "interpreter": "/home/inason/datapond-scratch/run-20261220-fable/clones/onet-database/.venv/bin/python",
+      "duckdb": "1.5.5",
+      "datapond_build_version": "0.1.4",
+      "datapond_build_install_origin": {
+        "url": "https://github.com/datapond-db/datapond-build",
+        "vcs_info": {
+          "vcs": "git",
+          "commit_id": "ba9f7198a0aff3b604953b5f7bd612d15ef1755e",
+          "requested_revision": "ba9f7198a0aff3b604953b5f7bd612d15ef1755e"
+        }
+      },
+      "metadata_helper_sha256": "a75c3e140ecba0ed43f0dab91fe2732c32dd40d0a742dab0a982ee8b1f02c3f5",
+      "helper_source_pin": {
+        "repository": "https://github.com/datapond-db/datapond-build",
+        "commit": "ba9f7198a0aff3b604953b5f7bd612d15ef1755e",
+        "path": "src/datapond_build/metadata.py",
+        "metadata_py_sha256": "a75c3e140ecba0ed43f0dab91fe2732c32dd40d0a742dab0a982ee8b1f02c3f5",
+        "derivation": "SHA-256 of git show <commit>:<path> bytes; compared by audit_release against the actual imported helper"
+      },
+      "metadata_helper_matches_pin": true
+    },
+    "upstream_diff_vs_31_0": {
+      "zip_members": {
+        "added": [
+          "career_interest_types_to_knowledge.csv",
+          "specific_interest_areas_to_knowledge.csv"
+        ],
+        "removed": []
+      },
+      "selected_tables_changed": {
+        "job_titles": {
+          "rows_31_0": 54269,
+          "rows_31_1": 54295,
+          "titles_added": 26,
+          "occupations_with_added_titles": 21,
+          "titles_removed": 0,
+          "existing_rows_with_changed_fields": 7
+        },
+        "content_model_reference": {
+          "rows": 3006,
+          "changed_cells": 7,
+          "detail": "Data base -> Database renames for 2.E.6.d/e/f/j element names; typo corrections in 2.E.6.f, 2.E.9.a, 2.E.9.n descriptions; all in the software-skills 2.E branch"
+        }
+      },
+      "selected_tables_byte_identical": [
+        "occupation_data",
+        "sample_of_reported_titles",
+        "essential_skills",
+        "transferable_skills",
+        "work_context",
+        "scales_reference",
+        "level_scale_anchors",
+        "work_context_categories",
+        "occupation_level_metadata",
+        "survey_booklet_locations"
+      ],
+      "official_release_notes": {
+        "url": "https://www.onetcenter.org/dictionary/31.1/excel/appendix_updates.html",
+        "summary": "525 occupations updated: Hot Technologies/In Demand software-skill updates; alternate job titles updated for 21 occupations; Career Interest Types to Knowledge and Specific Interest Areas to Knowledge linkage files added. No files removed."
+      }
+    },
+    "public_host_verified": false,
+    "publication_status": "local snapshot recorded before the 31.1 upload; see release-manifest.json at the published revision for the verified remote identities"
+  }
+}

@@ -1,0 +1,43 @@
+occupation_data 1016
+job_titles 54295
+sample_of_reported_titles 8189
+essential_skills 18200
+transferable_skills 45500
+work_context 305389
+content_model_reference 3006
+scales_reference 33
+level_scale_anchors 483
+work_context_categories 281
+occupation_level_metadata 32280
+survey_booklet_locations 211
+  occupation_data: 3 columns
+  job_titles: 5 columns
+  sample_of_reported_titles: 4 columns
+  essential_skills: 15 columns
+  transferable_skills: 15 columns
+  work_context: 16 columns
+  content_model_reference: 3 columns
+  scales_reference: 4 columns
+  level_scale_anchors: 6 columns
+  work_context_categories: 6 columns
+  occupation_level_metadata: 7 columns
+  survey_booklet_locations: 5 columns
+  Exported releases/31.1-release-final/DICTIONARY.md
+{
+  "status": "validated_local_not_published",
+  "release": "31.1",
+  "built_at_utc": "2026-12-20T17:43:20.604122+00:00",
+  "duckdb": "1.5.5",
+  "database_bytes": 11546624,
+  "database_sha256": "cf7e234ffef4b188fac5669fb7cc236983370f532edb7f43a274638b8fc9cb14",
+  "rows": 468883,
+  "data_tables": 12,
+  "dictionary_columns": 89,
+  "all_cells_reverified_after_read_only_reopen": true,
+  "build_input_sha256": {
+    "onet.py": "e77592948f41ba59f2f87f9aaeac576e7bb3b8fc1e48316045e5804d656f5af1",
+    "schema.json": "4f4215faf855ec7e5147da50ab45bed358c47974402f0d319ac62afe8ce0c425",
+    "source-lock.json": "8718cec896de72a205202a05bc50d715fa235f338c4c0c3fe1d273f977d4d8fa",
+    "pyproject.toml": "021b672d5b18ac854be59b52362ece6c5e0ec27278db8a3134e0e235d64af8d0"
+  }
+}

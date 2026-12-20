@@ -1,119 +1,130 @@
 {
-  "release": "31.0",
+  "release": "31.1",
   "archive": {
-    "url": "https://www.onetcenter.org/dl_files/database/db_31_0_csv.zip",
-    "bytes": 16237378,
-    "sha256": "55033fc68b4c13ec23e7f74dc6378660f6e854e75d55d6e333ae0a761d3987cd",
+    "url": "https://www.onetcenter.org/dl_files/database/db_31_1_csv.zip",
+    "bytes": 16239249,
+    "sha256": "34cc83255d3b112094f404470b2b122dee955261c56fed4a5fc7271ec3edb9cf",
     "headers": {
-      "Content-Length": "16237378",
-      "Last-Modified": "Tue, 25 Aug 2026 03:49:29 GMT",
-      "ETag": "\"6a8d10c9-f7c342\""
+      "Content-Length": "16239249",
+      "Last-Modified": "Tue, 15 Dec 2026 05:13:43 GMT",
+      "ETag": "\"6b20cc87-f7ca91\""
     }
   },
-  "retrieved_at_utc": "2026-10-18T13:07:49.984004+00:00",
+  "retrieved_at_utc": "2026-12-20T17:39:50+00:00",
   "documentation_snapshots": [
     {
-      "name": "contributing.html",
-      "sha256": "df142713a78b712184209cc3e6357cd510158566e9f4048b712bdabf2041465e",
-      "bytes": 9369,
-      "role": "local source documentation evidence; excluded from public source payload"
-    },
-    {
-      "name": "level_scale_anchors.html",
-      "sha256": "c8a8745ded955167ef85e2588abe91627bffe0a123259f34e933e534b577011e",
-      "bytes": 41563,
-      "role": "local source documentation evidence; excluded from public source payload"
-    },
-    {
-      "name": "transferable_skills.html",
-      "sha256": "b5d38ff9d8aecacfff5075025222182c1af2ee00abc2555c2ddfb60aff081a2d",
-      "bytes": 43935,
-      "role": "local source documentation evidence; excluded from public source payload"
-    },
-    {
-      "name": "work_context_categories.html",
-      "sha256": "a26ad6bcf3186f72581ee22d049c361b9b64178e21e1fd1977b1d5118d976c05",
-      "bytes": 41380,
-      "role": "local source documentation evidence; excluded from public source payload"
-    },
-    {
-      "name": "job_titles.html",
-      "sha256": "f507873d02469cf9549c77697bd2abc4fd68bf62d7f86145054e8749c45f450f",
-      "bytes": 41568,
-      "role": "local source documentation evidence; excluded from public source payload"
-    },
-    {
-      "name": "license.html",
-      "sha256": "150c03de18adde4b0748be2d7e6401d55ff4ecbd673513d36c83ee537bca2e72",
-      "bytes": 40517,
-      "role": "local source documentation evidence; excluded from public source payload"
-    },
-    {
-      "name": "database.html",
-      "sha256": "4b525928af3eb599ad6d2265500450b1bd4afb2cfa4761e1ddc468eeda254981",
-      "bytes": 424353,
-      "role": "local source documentation evidence; excluded from public source payload"
-    },
-    {
-      "name": "sample_of_reported_titles.html",
-      "sha256": "946f04cc9ca1ac44e04a077536268341511ec960c10b55bd119ac85e850b2a2b",
-      "bytes": 40353,
-      "role": "local source documentation evidence; excluded from public source payload"
-    },
-    {
-      "name": "scales_reference.html",
-      "sha256": "5eadd477c4ee44a865ed06da86226544ea1be457d4d3b07510a438263dbed528",
-      "bytes": 41569,
-      "role": "local source documentation evidence; excluded from public source payload"
-    },
-    {
-      "name": "occupation_data.html",
-      "sha256": "2518960b1794edd542f3d5f0468530e6d95599be7575c3e3967c1fe8d7ea4362",
-      "bytes": 42161,
-      "role": "local source documentation evidence; excluded from public source payload"
+      "name": "appendix_analyst.html",
+      "sha256": "1284f09fe1f0b3699c1b67e1d1697bcb6b7d7e1199d060b7424398bcf1d821a0",
+      "bytes": 39179,
+      "role": "local source documentation evidence (31.1 pages, retrieved 2026-12-20); excluded from public source payload"
     },
     {
       "name": "appendix_incumbent.html",
-      "sha256": "8ffb2d0a1478df28d3ed0eeafd02fbfe3b993706c03831ef15bb4bdbb340c470",
-      "bytes": 39429,
-      "role": "local source documentation evidence; excluded from public source payload"
+      "sha256": "e5ec6ebd1995af460e3f03a8ae9eeb7605087d5de2873b9b5c67af3909c08526",
+      "bytes": 39587,
+      "role": "local source documentation evidence (31.1 pages, retrieved 2026-12-20); excluded from public source payload"
+    },
+    {
+      "name": "appendix_updates.html",
+      "sha256": "b8088c0156da85614398a78bedff4adebdde77552af670cb0e8cd8d26d6ff8a8",
+      "bytes": 39818,
+      "role": "local source documentation evidence (31.1 pages, retrieved 2026-12-20); excluded from public source payload"
     },
     {
       "name": "content_model_reference.html",
-      "sha256": "94b6454f54499daf766f74bb7d3a29d257ab0e6d32a452f7cd4c02a8ce06947f",
-      "bytes": 44089,
-      "role": "local source documentation evidence; excluded from public source payload"
+      "sha256": "ed5672e915eedcffa8d3787e13877ab1925a8f9f914da94d295cdfa01c117f90",
+      "bytes": 44664,
+      "role": "local source documentation evidence (31.1 pages, retrieved 2026-12-20); excluded from public source payload"
     },
     {
-      "name": "appendix_analyst.html",
-      "sha256": "4062d6665cef091180bea6254700d7eb4829a54273457c9d7872b1a0f21c0abd",
-      "bytes": 39021,
-      "role": "local source documentation evidence; excluded from public source payload"
-    },
-    {
-      "name": "occupation_level_metadata.html",
-      "sha256": "5f8c36d0ddf61e5de40311e2f078ff16dcaaa204f8e93ebce9e3429136b86143",
-      "bytes": 40971,
-      "role": "local source documentation evidence; excluded from public source payload"
-    },
-    {
-      "name": "survey_booklet_locations.html",
-      "sha256": "4863b9d61818cd8714c82cdae7921358316822402b6e06bb40c7f649f46cb104",
-      "bytes": 40826,
-      "role": "local source documentation evidence; excluded from public source payload"
+      "name": "database.html",
+      "sha256": "ece300bb3d3fa0d72c2110a01a2ff8ddf83e3c508ed02d7497f7c905d63d3312",
+      "bytes": 431782,
+      "role": "local source documentation evidence (31.1 pages, retrieved 2026-12-20); excluded from public source payload"
     },
     {
       "name": "essential_skills.html",
-      "sha256": "fcabdeac51461bebbf3f750d8b46937ce2dfe46df14e5b1ec8d4429c5f0e6c3e",
-      "bytes": 43795,
-      "role": "local source documentation evidence; excluded from public source payload"
+      "sha256": "2dbc141bdeff6f18b9d43a5fb68b86e309c861113c08e3453d6f3ec3905ebf7c",
+      "bytes": 43872,
+      "role": "local source documentation evidence (31.1 pages, retrieved 2026-12-20); excluded from public source payload"
+    },
+    {
+      "name": "job_titles.html",
+      "sha256": "18307adde5e1186ec5346b231d5f969de1bec35e9ed8568656370364d541fa1c",
+      "bytes": 41726,
+      "role": "local source documentation evidence (31.1 pages, retrieved 2026-12-20); excluded from public source payload"
+    },
+    {
+      "name": "level_scale_anchors.html",
+      "sha256": "9d59f28fde3c659d1db7077354a4d8a77e6fedc550c4202ade3c82bc6e666e65",
+      "bytes": 41721,
+      "role": "local source documentation evidence (31.1 pages, retrieved 2026-12-20); excluded from public source payload"
+    },
+    {
+      "name": "license.html",
+      "sha256": "2e58b804926dfa64f53db8f53ed336d0acfda6e6dc58536270857fb93a976715",
+      "bytes": 40675,
+      "role": "local source documentation evidence (31.1 pages, retrieved 2026-12-20); excluded from public source payload"
+    },
+    {
+      "name": "occupation_data.html",
+      "sha256": "ae33096d1239ce0765e7842fe6b8cfbad3757440008396669e86b2dce328d52d",
+      "bytes": 42319,
+      "role": "local source documentation evidence (31.1 pages, retrieved 2026-12-20); excluded from public source payload"
+    },
+    {
+      "name": "occupation_level_metadata.html",
+      "sha256": "42ec0ffb17ca308f3cbed7222de30f17ce9995483a84fe747f3152250351cfc8",
+      "bytes": 41048,
+      "role": "local source documentation evidence (31.1 pages, retrieved 2026-12-20); excluded from public source payload"
+    },
+    {
+      "name": "sample_of_reported_titles.html",
+      "sha256": "32c6f675bd477603dc307b5e6a8efd90d42f43a2df7a37c4ce9af24640582a29",
+      "bytes": 40430,
+      "role": "local source documentation evidence (31.1 pages, retrieved 2026-12-20); excluded from public source payload"
+    },
+    {
+      "name": "scales_reference.html",
+      "sha256": "c32a1e03403a9cfca6410f6993fe0acf401999906000dbab7694b2e3f5fdc954",
+      "bytes": 41647,
+      "role": "local source documentation evidence (31.1 pages, retrieved 2026-12-20); excluded from public source payload"
+    },
+    {
+      "name": "survey_booklet_locations.html",
+      "sha256": "bd818d47bd7bb5abe99b93e293f0d108f0b847656963b48498ef2625ab31e2ee",
+      "bytes": 40984,
+      "role": "local source documentation evidence (31.1 pages, retrieved 2026-12-20); excluded from public source payload"
+    },
+    {
+      "name": "transferable_skills.html",
+      "sha256": "43ef61cebbcb4a7a0e37e7c536f8b6d86b8b9e16c96d8227f73508e8216e5827",
+      "bytes": 44012,
+      "role": "local source documentation evidence (31.1 pages, retrieved 2026-12-20); excluded from public source payload"
     },
     {
       "name": "work_context.html",
-      "sha256": "7c0ca1f00da176055e3d64b24b89b84a06e2c392b4eddd56046d364a11023b83",
-      "bytes": 44343,
-      "role": "local source documentation evidence; excluded from public source payload"
+      "sha256": "8b73195c992e7f51e906ec85f80c53515b872324d662df8881e5354f26eb56a8",
+      "bytes": 44420,
+      "role": "local source documentation evidence (31.1 pages, retrieved 2026-12-20); excluded from public source payload"
+    },
+    {
+      "name": "work_context_categories.html",
+      "sha256": "16e7a05300360bc111d8dc98261b6586c279f500e95b5d9a153e8979d4b41f44",
+      "bytes": 41538,
+      "role": "local source documentation evidence (31.1 pages, retrieved 2026-12-20); excluded from public source payload"
     }
   ],
-  "release_month": "2026-08"
+  "release_month": "2026-12",
+  "prior_release": {
+    "release": "31.0",
+    "archive_sha256": "55033fc68b4c13ec23e7f74dc6378660f6e854e75d55d6e333ae0a761d3987cd",
+    "artifact_sha256": "b7908bb82e50d4aa0310a6400e2193e2b11946a9d663ff2c8f1171037585c11b",
+    "immutable_hf_revision": "d0e84bacef02d4477423edbf7468cc3ec8fb79c2",
+    "attach_url": "https://huggingface.co/datasets/Nason/onet-database/resolve/d0e84bacef02d4477423edbf7468cc3ec8fb79c2/onet.duckdb"
+  },
+  "release_notes": {
+    "url": "https://www.onetcenter.org/dictionary/31.1/excel/appendix_updates.html",
+    "summary": "525 occupations updated: Hot Technologies/In Demand software-skill updates; alternate job titles updated for 21 occupations; Career Interest Types to Knowledge and Specific Interest Areas to Knowledge linkage files added. No files removed."
+  }
 }

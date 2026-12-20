@@ -1,7 +1,7 @@
 import datetime,hashlib,json,pathlib,re,sys
 import onet
 if not __debug__:raise RuntimeError('Run validation without Python optimization')
-db=pathlib.Path(sys.argv[1]) if len(sys.argv)>1 else onet.HERE/'releases/31.0-release-final/onet.duckdb'
+db=pathlib.Path(sys.argv[1]) if len(sys.argv)>1 else onet.HERE/'releases/31.1-release-final/onet.duckdb'
 with onet.connection(db,True) as con:
  queries=re.sub(r'--[^\n]*','',(onet.HERE/'examples.sql').read_text()).split(';')
  results=[]

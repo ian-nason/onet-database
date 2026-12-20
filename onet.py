@@ -1,4 +1,4 @@
-"""Pinned, bounded O*NET 31.0 ingestion. No source values are silently coerced."""
+"""Pinned, bounded O*NET 31.1 ingestion. No source values are silently coerced."""
 from __future__ import annotations
 import argparse, csv, datetime, decimal, hashlib, io, json, os, pathlib, re, shutil, urllib.request, zipfile
 import duckdb
@@ -169,7 +169,7 @@ def build(archive,out):
   con.execute('ALTER TABLE _columns ADD COLUMN description VARCHAR');con.execute('ALTER TABLE _columns ADD COLUMN source_header VARCHAR')
   for t,spec in SCHEMA.items():
    for col in spec['columns']:con.execute('UPDATE _columns SET description=?,source_header=? WHERE table_name=? AND column_name=?',[col['description'],col['source_header'],t,col['name']])
-  export_dictionary(con,out/'DICTIONARY.md',title='O*NET 31.0 subset data dictionary',tables=list(SCHEMA),intro=['Source: [O*NET 31.0 Database](https://www.onetcenter.org/database.html), USDOL/ETA, CC BY 4.0.','See README for attribution, modifications, grain, interpretation and limitations. Original MM/YYYY update dates remain strings.'])
+  export_dictionary(con,out/'DICTIONARY.md',title='O*NET 31.1 subset data dictionary',tables=list(SCHEMA),intro=['Source: [O*NET 31.1 Database](https://www.onetcenter.org/database.html), USDOL/ETA, CC BY 4.0.','See README for attribution, modifications, grain, interpretation and limitations. Original MM/YYYY update dates remain strings.'])
   with (out/'DICTIONARY.md').open('a') as f:
    f.write('\n## Field definitions and source headers\n\n')
    for t,spec in SCHEMA.items():
@@ -188,7 +188,7 @@ def build(archive,out):
  report={'status':'validated_local_not_published','release':LOCK['release'],'built_at_utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'duckdb':duckdb.__version__,'archive':LOCK['archive'],'database_bytes':(out/'onet.duckdb').stat().st_size,'database_sha256':sha(out/'onet.duckdb'),'rows':metadata[1],'data_tables':metadata[0],'dictionary_columns':metadata[2],'validation':validation,'source_comparison':persisted_proof,'all_cells_reverified_after_read_only_reopen':True,'build_input_sha256':{name:sha(HERE/name) for name in ['onet.py','schema.json','source-lock.json','pyproject.toml']}}
  save(out/'build-report.json',report);print(json.dumps({k:v for k,v in report.items() if k not in ['validation','source_comparison','archive']},indent=2),flush=True)
 def main():
- p=argparse.ArgumentParser();p.add_argument('--archive',type=pathlib.Path,default=HERE/'data/db_31_0_csv.zip');p.add_argument('--output',type=pathlib.Path,required=True);p.add_argument('--download',action='store_true');a=p.parse_args()
+ p=argparse.ArgumentParser();p.add_argument('--archive',type=pathlib.Path,default=HERE/'data/db_31_1_csv.zip');p.add_argument('--output',type=pathlib.Path,required=True);p.add_argument('--download',action='store_true');a=p.parse_args()
  if a.download:download(a.archive)
  build(a.archive,a.output)
 if __name__=='__main__':main()

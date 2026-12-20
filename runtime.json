@@ -1,14 +1,14 @@
 {
   "python": "3.12.3",
-  "interpreter": "/home/inason/datapond-maintenance/fjc-judges-database/.venv/bin/python",
+  "interpreter": "/home/inason/datapond-scratch/run-20261220-fable/clones/onet-database/.venv/bin/python",
   "duckdb": "1.5.5",
-  "datapond_build_version": "0.1.1",
+  "datapond_build_version": "0.1.4",
   "datapond_build_install_origin": {
     "url": "https://github.com/datapond-db/datapond-build",
     "vcs_info": {
       "vcs": "git",
-      "commit_id": "cee5ea7efcb4cab8650216f96fdadc6a6ac4c8c0",
-      "requested_revision": "v0.1.1"
+      "commit_id": "ba9f7198a0aff3b604953b5f7bd612d15ef1755e",
+      "requested_revision": "ba9f7198a0aff3b604953b5f7bd612d15ef1755e"
     }
   },
   "metadata_helper_sha256": "a75c3e140ecba0ed43f0dab91fe2732c32dd40d0a742dab0a982ee8b1f02c3f5",
@@ -23,40 +23,40 @@
   "used_helper_function_modules": {
     "ensure_metadata": {
       "module": "datapond_build.metadata",
-      "path": "/home/inason/datapond-maintenance/fjc-judges-database/.venv/lib/python3.12/site-packages/datapond_build/metadata.py",
+      "path": "/home/inason/datapond-scratch/run-20261220-fable/clones/onet-database/.venv/lib/python3.12/site-packages/datapond_build/metadata.py",
       "sha256": "a75c3e140ecba0ed43f0dab91fe2732c32dd40d0a742dab0a982ee8b1f02c3f5"
     },
     "build_columns_table": {
       "module": "datapond_build.metadata",
-      "path": "/home/inason/datapond-maintenance/fjc-judges-database/.venv/lib/python3.12/site-packages/datapond_build/metadata.py",
+      "path": "/home/inason/datapond-scratch/run-20261220-fable/clones/onet-database/.venv/lib/python3.12/site-packages/datapond_build/metadata.py",
       "sha256": "a75c3e140ecba0ed43f0dab91fe2732c32dd40d0a742dab0a982ee8b1f02c3f5"
     },
     "export_dictionary": {
       "module": "datapond_build.metadata",
-      "path": "/home/inason/datapond-maintenance/fjc-judges-database/.venv/lib/python3.12/site-packages/datapond_build/metadata.py",
+      "path": "/home/inason/datapond-scratch/run-20261220-fable/clones/onet-database/.venv/lib/python3.12/site-packages/datapond_build/metadata.py",
       "sha256": "a75c3e140ecba0ed43f0dab91fe2732c32dd40d0a742dab0a982ee8b1f02c3f5"
     }
   },
   "installed_packages": [
     {
       "name": "anyio",
-      "version": "4.15.1"
+      "version": "4.16.0"
     },
     {
       "name": "certifi",
-      "version": "2026.7.22"
+      "version": "2026.11.20"
     },
     {
       "name": "charset-normalizer",
-      "version": "3.5.1"
+      "version": "3.5.3"
     },
     {
       "name": "click",
-      "version": "8.5.0"
+      "version": "8.5.1"
     },
     {
       "name": "datapond-build",
-      "version": "0.1.1"
+      "version": "0.1.4"
     },
     {
       "name": "duckdb",
@@ -64,11 +64,11 @@
     },
     {
       "name": "filelock",
-      "version": "3.32.6"
+      "version": "4.7.0"
     },
     {
       "name": "fsspec",
-      "version": "2026.7.0"
+      "version": "2026.9.0"
     },
     {
       "name": "h11",
@@ -76,31 +76,31 @@
     },
     {
       "name": "hf-xet",
-      "version": "1.6.0"
+      "version": "1.8.2"
     },
     {
-      "name": "httpcore",
-      "version": "1.0.9"
+      "name": "httpcore2",
+      "version": "2.18.1"
     },
     {
-      "name": "httpx",
-      "version": "0.28.1"
+      "name": "httpx2",
+      "version": "2.18.1"
     },
     {
       "name": "huggingface_hub",
-      "version": "1.31.0"
+      "version": "2.8.0"
     },
     {
       "name": "idna",
-      "version": "3.19"
+      "version": "3.22"
     },
     {
       "name": "packaging",
-      "version": "26.3"
+      "version": "26.4"
     },
     {
       "name": "PyYAML",
-      "version": "6.0.3"
+      "version": "6.0.5"
     },
     {
       "name": "requests",
@@ -108,7 +108,11 @@
     },
     {
       "name": "tqdm",
-      "version": "4.70.1"
+      "version": "4.70.2"
+    },
+    {
+      "name": "truststore",
+      "version": "0.10.5"
     },
     {
       "name": "typing_extensions",
@@ -116,7 +120,7 @@
     },
     {
       "name": "urllib3",
-      "version": "2.7.0"
+      "version": "2.8.1"
     }
   ],
   "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39"
