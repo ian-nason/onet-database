@@ -1,0 +1,24 @@
+{
+  "checked_at_utc": "2026-12-20T17:52:00+00:00",
+  "pinned_revision": "59b76cfb8d16bc75c8089097329fa7cd3c145b1c",
+  "data_revision": "8b8964bd1f7c98c35d8500b703296bbb5aae8404",
+  "aux_sources_revision": "fad7a3b82c0971516393394f8a92aef583e421f8",
+  "rollback_revision_pre_refresh_main": "8ce65b3beedb3326fe880910474a8fbbf6307f14",
+  "prior_edition_31_0_revision": "d0e84bacef02d4477423edbf7468cc3ec8fb79c2",
+  "anonymous_range_check": {
+    "url": "https://huggingface.co/datasets/Nason/onet-database/resolve/59b76cfb8d16bc75c8089097329fa7cd3c145b1c/onet.duckdb",
+    "request": "Range: bytes=0-15, no credentials",
+    "status": 206,
+    "content_range": "bytes 0-15/11546624",
+    "first_bytes_contain": "DUCK magic at offset 8"
+  },
+  "anonymous_httpfs_query": {
+    "client": "duckdb 1.4.3 httpfs, HF_TOKEN unset, fresh HOME",
+    "results": {
+      "metadata_total_rows": 468883,
+      "job_titles_rows": 54295,
+      "source_release": "31.1",
+      "corrected_element_2_E_6_d": "Database management system software"
+    }
+  }
+}

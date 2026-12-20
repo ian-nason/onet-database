@@ -1,0 +1,200 @@
+{
+  "attach_file": "onet.duckdb",
+  "build": {
+    "built_at": "2026-12-20T17:44:55Z",
+    "command": "/home/inason/datapond-maintenance/datapond-build/src/datapond_build/publish.py --db releases/31.1-release-final/onet.duckdb --card card.yaml --dictionary DICTIONARY.md --dataset-id onet --source-manifest source-lock.json --data-date-range 2005-12..2026-08 --manifest-out releases/31.1-release-final/release-manifest.json",
+    "environment": "python 3.12.3, duckdb 1.5.5, Linux x86_64",
+    "git_commit": "cda95b9575efde7cc4f54ac01d21126b8cd77117"
+  },
+  "coverage": {
+    "data_date_range": "2005-12..2026-08"
+  },
+  "dataset_id": "onet",
+  "dictionary_file": "DICTIONARY.md",
+  "files": [
+    {
+      "bytes": 11546624,
+      "name": "onet.duckdb",
+      "role": "database",
+      "sha256": "cf7e234ffef4b188fac5669fb7cc236983370f532edb7f43a274638b8fc9cb14"
+    },
+    {
+      "bytes": 18190,
+      "name": "DICTIONARY.md",
+      "role": "dictionary",
+      "sha256": "c0394a7ab7cb6c532241b56c1d0eccc9ce0853f280353ec76267ac5363136fac"
+    }
+  ],
+  "hf_repo": "Nason/onet-database",
+  "manifest_version": 1,
+  "rights": {
+    "license": "cc-by-4.0",
+    "license_link": "https://www.onetcenter.org/license_db.html",
+    "license_name": null
+  },
+  "schema": {
+    "table_rows": {
+      "content_model_reference": 3006,
+      "essential_skills": 18200,
+      "job_titles": 54295,
+      "level_scale_anchors": 483,
+      "occupation_data": 1016,
+      "occupation_level_metadata": 32280,
+      "sample_of_reported_titles": 8189,
+      "scales_reference": 33,
+      "survey_booklet_locations": 211,
+      "transferable_skills": 45500,
+      "work_context": 305389,
+      "work_context_categories": 281
+    },
+    "tables": 12,
+    "total_rows": 468883
+  },
+  "sources": {
+    "archive": {
+      "bytes": 16239249,
+      "headers": {
+        "Content-Length": "16239249",
+        "ETag": "\"6b20cc87-f7ca91\"",
+        "Last-Modified": "Tue, 15 Dec 2026 05:13:43 GMT"
+      },
+      "sha256": "34cc83255d3b112094f404470b2b122dee955261c56fed4a5fc7271ec3edb9cf",
+      "url": "https://www.onetcenter.org/dl_files/database/db_31_1_csv.zip"
+    },
+    "documentation_snapshots": [
+      {
+        "bytes": 39179,
+        "name": "appendix_analyst.html",
+        "role": "local source documentation evidence (31.1 pages, retrieved 2026-12-20); excluded from public source payload",
+        "sha256": "1284f09fe1f0b3699c1b67e1d1697bcb6b7d7e1199d060b7424398bcf1d821a0"
+      },
+      {
+        "bytes": 39587,
+        "name": "appendix_incumbent.html",
+        "role": "local source documentation evidence (31.1 pages, retrieved 2026-12-20); excluded from public source payload",
+        "sha256": "e5ec6ebd1995af460e3f03a8ae9eeb7605087d5de2873b9b5c67af3909c08526"
+      },
+      {
+        "bytes": 39818,
+        "name": "appendix_updates.html",
+        "role": "local source documentation evidence (31.1 pages, retrieved 2026-12-20); excluded from public source payload",
+        "sha256": "b8088c0156da85614398a78bedff4adebdde77552af670cb0e8cd8d26d6ff8a8"
+      },
+      {
+        "bytes": 44664,
+        "name": "content_model_reference.html",
+        "role": "local source documentation evidence (31.1 pages, retrieved 2026-12-20); excluded from public source payload",
+        "sha256": "ed5672e915eedcffa8d3787e13877ab1925a8f9f914da94d295cdfa01c117f90"
+      },
+      {
+        "bytes": 431782,
+        "name": "database.html",
+        "role": "local source documentation evidence (31.1 pages, retrieved 2026-12-20); excluded from public source payload",
+        "sha256": "ece300bb3d3fa0d72c2110a01a2ff8ddf83e3c508ed02d7497f7c905d63d3312"
+      },
+      {
+        "bytes": 43872,
+        "name": "essential_skills.html",
+        "role": "local source documentation evidence (31.1 pages, retrieved 2026-12-20); excluded from public source payload",
+        "sha256": "2dbc141bdeff6f18b9d43a5fb68b86e309c861113c08e3453d6f3ec3905ebf7c"
+      },
+      {
+        "bytes": 41726,
+        "name": "job_titles.html",
+        "role": "local source documentation evidence (31.1 pages, retrieved 2026-12-20); excluded from public source payload",
+        "sha256": "18307adde5e1186ec5346b231d5f969de1bec35e9ed8568656370364d541fa1c"
+      },
+      {
+        "bytes": 41721,
+        "name": "level_scale_anchors.html",
+        "role": "local source documentation evidence (31.1 pages, retrieved 2026-12-20); excluded from public source payload",
+        "sha256": "9d59f28fde3c659d1db7077354a4d8a77e6fedc550c4202ade3c82bc6e666e65"
+      },
+      {
+        "bytes": 40675,
+        "name": "license.html",
+        "role": "local source documentation evidence (31.1 pages, retrieved 2026-12-20); excluded from public source payload",
+        "sha256": "2e58b804926dfa64f53db8f53ed336d0acfda6e6dc58536270857fb93a976715"
+      },
+      {
+        "bytes": 42319,
+        "name": "occupation_data.html",
+        "role": "local source documentation evidence (31.1 pages, retrieved 2026-12-20); excluded from public source payload",
+        "sha256": "ae33096d1239ce0765e7842fe6b8cfbad3757440008396669e86b2dce328d52d"
+      },
+      {
+        "bytes": 41048,
+        "name": "occupation_level_metadata.html",
+        "role": "local source documentation evidence (31.1 pages, retrieved 2026-12-20); excluded from public source payload",
+        "sha256": "42ec0ffb17ca308f3cbed7222de30f17ce9995483a84fe747f3152250351cfc8"
+      },
+      {
+        "bytes": 40430,
+        "name": "sample_of_reported_titles.html",
+        "role": "local source documentation evidence (31.1 pages, retrieved 2026-12-20); excluded from public source payload",
+        "sha256": "32c6f675bd477603dc307b5e6a8efd90d42f43a2df7a37c4ce9af24640582a29"
+      },
+      {
+        "bytes": 41647,
+        "name": "scales_reference.html",
+        "role": "local source documentation evidence (31.1 pages, retrieved 2026-12-20); excluded from public source payload",
+        "sha256": "c32a1e03403a9cfca6410f6993fe0acf401999906000dbab7694b2e3f5fdc954"
+      },
+      {
+        "bytes": 40984,
+        "name": "survey_booklet_locations.html",
+        "role": "local source documentation evidence (31.1 pages, retrieved 2026-12-20); excluded from public source payload",
+        "sha256": "bd818d47bd7bb5abe99b93e293f0d108f0b847656963b48498ef2625ab31e2ee"
+      },
+      {
+        "bytes": 44012,
+        "name": "transferable_skills.html",
+        "role": "local source documentation evidence (31.1 pages, retrieved 2026-12-20); excluded from public source payload",
+        "sha256": "43ef61cebbcb4a7a0e37e7c536f8b6d86b8b9e16c96d8227f73508e8216e5827"
+      },
+      {
+        "bytes": 44420,
+        "name": "work_context.html",
+        "role": "local source documentation evidence (31.1 pages, retrieved 2026-12-20); excluded from public source payload",
+        "sha256": "8b73195c992e7f51e906ec85f80c53515b872324d662df8881e5354f26eb56a8"
+      },
+      {
+        "bytes": 41538,
+        "name": "work_context_categories.html",
+        "role": "local source documentation evidence (31.1 pages, retrieved 2026-12-20); excluded from public source payload",
+        "sha256": "16e7a05300360bc111d8dc98261b6586c279f500e95b5d9a153e8979d4b41f44"
+      }
+    ],
+    "prior_release": {
+      "archive_sha256": "55033fc68b4c13ec23e7f74dc6378660f6e854e75d55d6e333ae0a761d3987cd",
+      "artifact_sha256": "b7908bb82e50d4aa0310a6400e2193e2b11946a9d663ff2c8f1171037585c11b",
+      "attach_url": "https://huggingface.co/datasets/Nason/onet-database/resolve/d0e84bacef02d4477423edbf7468cc3ec8fb79c2/onet.duckdb",
+      "immutable_hf_revision": "d0e84bacef02d4477423edbf7468cc3ec8fb79c2",
+      "release": "31.0"
+    },
+    "release": "31.1",
+    "release_month": "2026-12",
+    "release_notes": {
+      "summary": "525 occupations updated: Hot Technologies/In Demand software-skill updates; alternate job titles updated for 21 occupations; Career Interest Types to Knowledge and Specific Interest Areas to Knowledge linkage files added. No files removed.",
+      "url": "https://www.onetcenter.org/dictionary/31.1/excel/appendix_updates.html"
+    },
+    "retrieved_at_utc": "2026-12-20T17:39:50+00:00"
+  },
+  "verified": {
+    "data_revision": "8b8964bd1f7c98c35d8500b703296bbb5aae8404",
+    "methods": {
+      "DICTIONARY.md": "git-blob-sha1",
+      "README.md": "git-blob-sha1",
+      "onet.duckdb": "lfs-sha256",
+      "release-manifest.json": "git-blob-sha1"
+    },
+    "revision": "59b76cfb8d16bc75c8089097329fa7cd3c145b1c",
+    "urls": {
+      "DICTIONARY.md": "https://huggingface.co/datasets/Nason/onet-database/resolve/59b76cfb8d16bc75c8089097329fa7cd3c145b1c/DICTIONARY.md",
+      "README.md": "https://huggingface.co/datasets/Nason/onet-database/resolve/59b76cfb8d16bc75c8089097329fa7cd3c145b1c/README.md",
+      "onet.duckdb": "https://huggingface.co/datasets/Nason/onet-database/resolve/59b76cfb8d16bc75c8089097329fa7cd3c145b1c/onet.duckdb",
+      "release-manifest.json": "https://huggingface.co/datasets/Nason/onet-database/resolve/59b76cfb8d16bc75c8089097329fa7cd3c145b1c/release-manifest.json"
+    },
+    "verified_at": "2026-12-20T17:45:04Z"
+  }
+}
