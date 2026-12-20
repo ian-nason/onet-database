@@ -1,6 +1,6 @@
-# O*NET 31.0 Occupations, Skills and Work Context
+# O*NET 31.1 Occupations, Skills and Work Context
 
-Occupation titles, skill ratings and descriptions of working conditions from O*NET release 31.0. Use this subset to compare the skills occupations require and reported conditions such as standing or exposure to disease. An element is a skill or work-condition item. Ratings describe an occupation, element and scale, not individual workers; update months vary within this single snapshot. Wages, employment counts and health outcomes are not included.
+Occupation titles, skill ratings and descriptions of working conditions from O*NET release 31.1 (December 2026). Use this subset to compare the skills occupations require and reported conditions such as standing or exposure to disease. An element is a skill or work-condition item. Ratings describe an occupation, element and scale, not individual workers; update months vary within this single snapshot. Wages, employment counts and health outcomes are not included.
 
 <a id="quick-start"></a>
 
@@ -45,9 +45,9 @@ Queries run on your computer and read the byte ranges they need. A small result 
 
 ## Tables
 
-This subset contains **468,857 rows across 12 tables (89 columns)**, three convenience views, datapond metadata and a column dictionary. Start with `v_skills` for skill importance and level; use the work-context views for reported working conditions and `job_titles` for alternate occupation titles.
+This subset contains **468,883 rows across 12 tables (89 columns)**, three convenience views, datapond metadata and a column dictionary. Start with `v_skills` for skill importance and level; use the work-context views for reported working conditions and `job_titles` for alternate occupation titles.
 
-See the [data dictionary](https://github.com/ian-nason/onet-database/blob/5ea8ac19db5246ee6641c082a26acc0fbf544ac2/DICTIONARY.md) for column definitions.
+See the [data dictionary](https://github.com/ian-nason/onet-database/blob/main/DICTIONARY.md) for column definitions.
 
 A rating row describes one occupation, one element and one scale; work-context distributions also have a response category. Occupation records, alternate titles and reference tables have different units, listed below. Rating update months vary within this single release.
 
@@ -57,7 +57,7 @@ A rating row describes one occupation, one element and one scale; work-context d
 | `transferable_skills` | Transferable-skill importance and level ratings with uncertainty, flags and update month | 45,500 | 15 |
 | `work_context` | Work-context scale means and separate response-category percentages; never pool scales/categories | 305,389 | 16 |
 | `occupation_data` | O*NET-SOC 2019 occupation codes, titles and descriptions; one row per occupation | 1,016 | 3 |
-| `job_titles` | Alternate job titles and original source codes; many titles per occupation | 54,269 | 5 |
+| `job_titles` | Alternate job titles and original source codes; many titles per occupation | 54,295 | 5 |
 | `sample_of_reported_titles` | Sample job titles reported by workers, with My Next Move display flag | 8,189 | 4 |
 | `occupation_level_metadata` | Collection modes, response rates and demographics; not population microdata | 32,280 | 7 |
 | `content_model_reference` | Definitions of content-model elements, including hierarchy nodes beyond this subset | 3,006 | 3 |
@@ -66,7 +66,7 @@ A rating row describes one occupation, one element and one scale; work-context d
 | `work_context_categories` | Labels keyed by element, scale and category for work-context response distributions | 281 | 6 |
 | `survey_booklet_locations` | Survey question identifiers keyed by element and scale; includes other domains | 211 | 5 |
 
-Skill coverage is 910 occupations with 10 essential and 25 transferable elements. Work-context coverage is 911 occupations and 57 elements; distributions cover 902. The 1,016 occupation records are not all rated in each domain. Other 31.0 files (abilities, knowledge, software skills, tasks, crosswalks) are not loaded. `_metadata` has one row per data table; `_columns` carries original headers and descriptions.
+Skill coverage is 910 occupations with 10 essential and 25 transferable elements. Work-context coverage is 911 occupations and 57 elements; distributions cover 902. The 1,016 occupation records are not all rated in each domain. Other 31.1 files (abilities, knowledge, software skills, tasks, crosswalks) are not loaded. `_metadata` has one row per data table; `_columns` carries original headers and descriptions.
 
 ## Pre-built Views
 
@@ -82,7 +82,7 @@ No view drops suppressed or low-precision ratings; filter on `recommend_suppress
 
 1. **Scales are not interchangeable.** `IM` is importance (1 to 5), `LV` is level (0 to 7), `CX` is a 1 to 5 mean, `CT` a 1 to 3 mean, and `CXP`/`CTP` are category percentages (0 to 100). Never pool `data_value` across scales; use `scales_reference`, `level_scale_anchors` and `work_context_categories` for meaning.
 2. **Suppression and relevance flags.** `recommend_suppress='Y'` marks low precision; values are retained exactly. For rankings, require an explicit `'N'`, which also excludes rows where the flag is missing. `not_relevant='Y'` is a separate flag; a missing value is not an explicit `'N'`.
-3. **Uncertainty is per rating.** `n` is the rating sample size, not employment. Standard errors and confidence bounds come from the analyst, incumbent, occupational-expert or transition methods documented by O*NET; do not pool ratings as if independent. See the official [analyst](https://www.onetcenter.org/dictionary/31.0/csv/appendix_analyst.html) and [incumbent/expert](https://www.onetcenter.org/dictionary/31.0/csv/appendix_incumbent.html) notes.
+3. **Uncertainty is per rating.** `n` is the rating sample size, not employment. Standard errors and confidence bounds come from the analyst, incumbent, occupational-expert or transition methods documented by O*NET; do not pool ratings as if independent. See the official [analyst](https://www.onetcenter.org/dictionary/31.1/csv/appendix_analyst.html) and [incumbent/expert](https://www.onetcenter.org/dictionary/31.1/csv/appendix_incumbent.html) notes.
 4. **One snapshot, not a panel.** `update_date` keeps the source `MM/YYYY` string; selected ratings span December 2005 to August 2026 and skills span June 2010 to August 2026. Parsing with `strptime(update_date, '%m/%Y')` is for ordering only.
 5. **O*NET-SOC codes are ten characters.** Several detailed occupations share a six-digit SOC parent, so a crosswalk is not necessarily one-to-one. No SOC, NAICS, QCEW or ATUS crosswalk is included.
 6. **Joins can multiply rows.** An occupation has many titles, skills and context rows. Select or aggregate each table to one row per occupation before joining, as the comparison example does.
@@ -143,7 +143,7 @@ SET threads = 1;
 SET max_temp_directory_size = '0B';
 INSTALL httpfs;
 LOAD httpfs;
-ATTACH 'https://huggingface.co/datasets/Nason/onet-database/resolve/d0e84bacef02d4477423edbf7468cc3ec8fb79c2/onet.duckdb' AS onet (READ_ONLY);
+ATTACH 'https://huggingface.co/datasets/Nason/onet-database/resolve/59b76cfb8d16bc75c8089097329fa7cd3c145b1c/onet.duckdb' AS onet (READ_ONLY);
 
 -- Occupations with the highest mean reported exposure to disease or infection
 SELECT onet_soc_code, title, data_value AS mean_exposure, lower_ci_bound, upper_ci_bound, n, update_date
@@ -153,12 +153,12 @@ ORDER BY data_value DESC, onet_soc_code
 LIMIT 15;
 ```
 
-The database file is 10.8 MiB. DuckDB fetches byte ranges as needed; transfer volume depends on the query. File size is disk storage, not a RAM estimate. Remote queries still run on your machine and can transfer much of the file. A filter or `LIMIT` after a join or aggregate does not guarantee a small scan. The 128 MiB setting limits DuckDB's buffer pool, not the whole Python/R process; with spill disabled, a larger query can fail at that limit. Download only if you have room for the file, temporary download bytes and any existing copy.
+The database file is 11.0 MiB. DuckDB fetches byte ranges as needed; transfer volume depends on the query. File size is disk storage, not a RAM estimate. Remote queries still run on your machine and can transfer much of the file. A filter or `LIMIT` after a join or aggregate does not guarantee a small scan. The 128 MiB setting limits DuckDB's buffer pool, not the whole Python/R process; with spill disabled, a larger query can fail at that limit. Download only if you have room for the file, temporary download bytes and any existing copy.
 
 The examples use this immutable artifact URL:
 
 ```
-https://huggingface.co/datasets/Nason/onet-database/resolve/d0e84bacef02d4477423edbf7468cc3ec8fb79c2/onet.duckdb
+https://huggingface.co/datasets/Nason/onet-database/resolve/59b76cfb8d16bc75c8089097329fa7cd3c145b1c/onet.duckdb
 ```
 
 ### Python (duckdb)
@@ -169,7 +169,7 @@ Install the Python dependency once in the environment that runs your query: `pyt
 import duckdb
 con = duckdb.connect(config={"memory_limit": "128MiB", "threads": "1", "max_temp_directory_size": "0B"})
 con.sql("INSTALL httpfs; LOAD httpfs;")
-con.sql("ATTACH 'https://huggingface.co/datasets/Nason/onet-database/resolve/d0e84bacef02d4477423edbf7468cc3ec8fb79c2/onet.duckdb' AS onet (READ_ONLY)")
+con.sql("ATTACH 'https://huggingface.co/datasets/Nason/onet-database/resolve/59b76cfb8d16bc75c8089097329fa7cd3c145b1c/onet.duckdb' AS onet (READ_ONLY)")
 con.sql("SELECT * FROM onet._metadata").show()
 con.sql("""
     SELECT skill_domain, element_name, data_value AS importance, lower_ci_bound, upper_ci_bound
@@ -189,7 +189,7 @@ library(DBI)
 con <- dbConnect(duckdb::duckdb(config = list(memory_limit = "128MiB", threads = "1", max_temp_directory_size = "0B")))
 dbExecute(con, "INSTALL httpfs")
 dbExecute(con, "LOAD httpfs")
-dbExecute(con, "ATTACH 'https://huggingface.co/datasets/Nason/onet-database/resolve/d0e84bacef02d4477423edbf7468cc3ec8fb79c2/onet.duckdb' AS onet (READ_ONLY)")
+dbExecute(con, "ATTACH 'https://huggingface.co/datasets/Nason/onet-database/resolve/59b76cfb8d16bc75c8089097329fa7cd3c145b1c/onet.duckdb' AS onet (READ_ONLY)")
 dbGetQuery(con, "SELECT onet_soc_code, title FROM onet.occupation_data ORDER BY onet_soc_code LIMIT 5")
 dbDisconnect(con, shutdown = TRUE)
 ```
@@ -250,11 +250,11 @@ For an exact-version local copy, use the immutable URL above. In Python datapond
 
 Source: [U.S. Department of Labor, Employment and Training Administration (O*NET)](https://www.onetcenter.org/database.html). License: CC-BY-4.0.
 
-Download/query the [Hugging Face dataset](https://huggingface.co/datasets/Nason/onet-database). Published to Hugging Face on 2026-10-18. The dataset is included in the public datapond catalog as `onet`.
+Download/query the [Hugging Face dataset](https://huggingface.co/datasets/Nason/onet-database). Published to Hugging Face on 2026-10-18; refreshed to release 31.1 on 2026-12-20. The dataset is included in the public datapond catalog as `onet`.
 
-O*NET 31.0 Database, U.S. Department of Labor, Employment and Training Administration, developed by the National Center for O*NET Development. The pinned source ZIP is 16,237,378 bytes, SHA-256 `55033fc68b4c13ec23e7f74dc6378660f6e854e75d55d6e333ae0a761d3987cd`; 12 of its files are loaded. O*NET publishes quarterly with a primary third-quarter update; this repository does not promise an automatic refresh.
+O*NET 31.1 Database, U.S. Department of Labor, Employment and Training Administration, developed by the National Center for O*NET Development. The pinned source ZIP is 16,239,249 bytes, SHA-256 `34cc83255d3b112094f404470b2b122dee955261c56fed4a5fc7271ec3edb9cf`; 12 of its files are loaded. Versus 31.0 the ZIP adds two Related Domains linkage files (not loaded) and removes none, matching the [official 31.1 release notes](https://www.onetcenter.org/dictionary/31.1/excel/appendix_updates.html); of the loaded files, only `job_titles` (26 titles added across 21 occupations, 7 rows with changed source codes) and `content_model_reference` (7 corrected software-skill names/definitions in the 2.E branch) changed, and the 10 other loaded files are byte-identical, so all ratings carry over from 31.0 unchanged. O*NET publishes quarterly with a primary third-quarter update; this repository does not promise an automatic refresh.
 
-Artifact: `onet.duckdb`, 11,284,480 bytes, SHA-256 `b7908bb82e50d4aa0310a6400e2193e2b11946a9d663ff2c8f1171037585c11b`, dataset commit `d0e84bacef02d4477423edbf7468cc3ec8fb79c2`.
+Artifact: `onet.duckdb`, 11,546,624 bytes, SHA-256 `cf7e234ffef4b188fac5669fb7cc236983370f532edb7f43a274638b8fc9cb14`, dataset commit `59b76cfb8d16bc75c8089097329fa7cd3c145b1c`. The prior 31.0 edition (11,284,480 bytes, SHA-256 `b7908bb8…85c11b`) remains available at the immutable revision [`d0e84bac`](https://huggingface.co/datasets/Nason/onet-database/resolve/d0e84bacef02d4477423edbf7468cc3ec8fb79c2/onet.duckdb).
 
 ### Download and client verification
 
@@ -264,11 +264,11 @@ Default-catalog discovery and representative remote queries were verified after 
 
 ### License and Attribution
 
-This product uses the **O*NET 31.0 Database**, produced by the **U.S. Department of Labor, Employment and Training Administration (USDOL/ETA)** and developed by the National Center for O*NET Development, under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). See the [official database license](https://www.onetcenter.org/license_db.html). O*NET® is a trademark of USDOL/ETA.
+This product uses the **O*NET 31.1 Database**, produced by the **U.S. Department of Labor, Employment and Training Administration (USDOL/ETA)** and developed by the National Center for O*NET Development, under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). See the [official database license](https://www.onetcenter.org/license_db.html). O*NET® is a trademark of USDOL/ETA.
 
 Datapond has modified the representation: selected 12 files; renamed columns to snake_case (`Date` → `update_date`); converted exact decimal/integer fields and empty fields to SQL types/NULL; added three views, metadata, dictionary, validation and examples. No source ratings, occupation titles, date tokens, flags or nonblank text values were revised, rescaled, imputed or suppressed. USDOL/ETA has not approved, endorsed or tested these modifications. The scripts and documentation describe every transformation. The database content license is CC BY 4.0; no public-domain claim is made. O*NET career exploration tools are outside this subset and this license statement.
 
-For citation, include O*NET release 31.0, USDOL/ETA, the CC BY 4.0 license link, this derivative's artifact SHA-256 and the recorded build date. Public-host verification is recorded in [PUBLICATION.md](https://github.com/ian-nason/onet-database/blob/main/PUBLICATION.md); the dataset is now included in the public datapond catalog.
+For citation, include O*NET release 31.1, USDOL/ETA, the CC BY 4.0 license link, this derivative's artifact SHA-256 and the recorded build date. Public-host verification is recorded in [PUBLICATION.md](https://github.com/ian-nason/onet-database/blob/main/PUBLICATION.md); the dataset is now included in the public datapond catalog.
 
 ### Build from Source
 
@@ -292,6 +292,12 @@ Use a fresh isolated checkout and output directory. The supervisor bounds memory
 
 ### Changelog
 
+#### 2026-12-20 — O*NET 31.1 refresh
+
+- Rebuilt from the official 31.1 CSV distribution (December 2026): 468,883 rows across 12 tables (89 columns). Artifact 11,546,624 bytes, SHA-256 `cf7e234f…9cb14`, commit `59b76cfb`.
+- Versus 31.0: +26 alternate job titles across 21 occupations and 7 corrected content-model software-skill names/definitions; the 10 other loaded files are byte-identical. Matches the official [31.1 release notes](https://www.onetcenter.org/dictionary/31.1/excel/appendix_updates.html).
+- Every typed cell re-verified against an independent read of the pinned 31.1 ZIP; anonymous range and httpfs checks passed at the new immutable URL. The 31.0 edition stays at revision `d0e84bac`. The public datapond registry still pins the 31.0 revision; a registry update is tracked separately.
+
 #### 2026-10-18 — Documentation refresh
 
 - Added Python/R quick starts, table descriptions and column counts, view guidance, navigation, and clearer researcher caveats.
@@ -299,6 +305,6 @@ Use a fresh isolated checkout and output directory. The supervisor bounds memory
 
 #### 2026-10-18 — Initial release
 
-- O*NET 31.0 subset: 468,857 rows across 12 tables (89 columns) and 3 views. Artifact 11,284,480 bytes, SHA-256 `b7908bb8…85c11b`, commit `d0e84bac`.
+- O*NET 31.0 subset: 468,883 rows across 12 tables (89 columns) and 3 views. Artifact 11,284,480 bytes, SHA-256 `b7908bb8…85c11b`, commit `d0e84bac`.
 - Every typed cell verified against an independent read of the pinned source ZIP; public immutable URL, HTTP range requests and the installed Python and R clients tested after upload.
 - Registry entry initially opened as a draft pull request; later merged after integration review.
