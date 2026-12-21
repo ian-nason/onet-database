@@ -260,7 +260,7 @@ Artifact: `onet.duckdb`, 11,546,624 bytes, SHA-256 `cf7e234ffef4b188fac5669fb7cc
 
 Verify the recorded artifact SHA-256 after downloading an exact-version copy from the immutable URL above; see [consumer verification](https://github.com/ian-nason/onet-database/blob/main/docs/CONSUMERS.md) for the tested configuration.
 
-Default-catalog discovery and representative remote queries were verified after the registry merge. Earlier full-download checks used an isolated candidate registry. See [consumer verification](https://github.com/ian-nason/onet-database/blob/main/docs/CONSUMERS.md) for exact client versions, paths, resource limits and download behavior. The direct URL examples above work independently of the catalog.
+See [consumer verification](https://github.com/ian-nason/onet-database/blob/main/docs/CONSUMERS.md) for exact client versions, paths, resource limits and download behavior. The direct URL examples above work independently of the catalog.
 
 ### License and Attribution
 
@@ -268,7 +268,7 @@ This product uses the **O*NET 31.1 Database**, produced by the **U.S. Department
 
 Datapond has modified the representation: selected 12 files; renamed columns to snake_case (`Date` → `update_date`); converted exact decimal/integer fields and empty fields to SQL types/NULL; added three views, metadata, dictionary, validation and examples. No source ratings, occupation titles, date tokens, flags or nonblank text values were revised, rescaled, imputed or suppressed. USDOL/ETA has not approved, endorsed or tested these modifications. The scripts and documentation describe every transformation. The database content license is CC BY 4.0; no public-domain claim is made. O*NET career exploration tools are outside this subset and this license statement.
 
-For citation, include O*NET release 31.1, USDOL/ETA, the CC BY 4.0 license link, this derivative's artifact SHA-256 and the recorded build date. Public-host verification is recorded in [PUBLICATION.md](https://github.com/ian-nason/onet-database/blob/main/PUBLICATION.md); the dataset is now included in the public datapond catalog.
+For citation, include O*NET release 31.1, USDOL/ETA, the CC BY 4.0 license link, this derivative's artifact SHA-256 and the recorded build date. Public-host verification is recorded in [PUBLICATION.md](https://github.com/ian-nason/onet-database/blob/main/PUBLICATION.md); the dataset is included in the public datapond catalog.
 
 ### Build from Source
 
@@ -296,15 +296,8 @@ Use a fresh isolated checkout and output directory. The supervisor bounds memory
 
 - Rebuilt from the official 31.1 CSV distribution (December 2026): 468,883 rows across 12 tables (89 columns). Artifact 11,546,624 bytes, SHA-256 `cf7e234f…9cb14`, commit `59b76cfb`.
 - Versus 31.0: +26 alternate job titles across 21 occupations and 7 corrected content-model software-skill names/definitions; the 10 other loaded files are byte-identical. Matches the official [31.1 release notes](https://www.onetcenter.org/dictionary/31.1/excel/appendix_updates.html).
-- Every typed cell re-verified against an independent read of the pinned 31.1 ZIP; anonymous range and httpfs checks passed at the new immutable URL. The 31.0 edition stays at revision `d0e84bac`. The public datapond registry still pins the 31.0 revision; a registry update is tracked separately.
-
-#### 2026-10-18 — Documentation refresh
-
-- Added Python/R quick starts, table descriptions and column counts, view guidance, navigation, and clearer researcher caveats.
-- Database bytes, schema, source locks and validated query results are unchanged. Catalog integration was pending at this documentation checkpoint; it is now complete.
+- The 31.0 edition stays at revision `d0e84bac`. The public datapond registry still pins the 31.0 revision.
 
 #### 2026-10-18 — Initial release
 
 - O*NET 31.0 subset: 468,883 rows across 12 tables (89 columns) and 3 views. Artifact 11,284,480 bytes, SHA-256 `b7908bb8…85c11b`, commit `d0e84bac`.
-- Every typed cell verified against an independent read of the pinned source ZIP; public immutable URL, HTTP range requests and the installed Python and R clients tested after upload.
-- Registry entry initially opened as a draft pull request; later merged after integration review.
